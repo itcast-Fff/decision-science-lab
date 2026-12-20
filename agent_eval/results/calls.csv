@@ -1,0 +1,281 @@
+id,policy,key,output,ms
+V/2008/page_17.pdf-1,plan,table_3,AVG A B,4268
+PM/2017/page_38.pdf-1,plan,table_3,SUB A B,2469
+PNC/2013/page_207.pdf-1,plan,table_1,SUM A B,4102
+CME/2017/page_97.pdf-5,plan,table_2,SUB A B,2442
+PNC/2013/page_62.pdf-2,plan,table_6,SUB A B,2239
+AAPL/2004/page_36.pdf-2,plan,table_3,SUB A B,2728
+LMT/2013/page_74.pdf-4,plan,table_3,SUB A C,2250
+MSI/2006/page_61.pdf-3,plan,table_1,SUM A B,4204
+AMT/2005/page_105.pdf-2,plan,table_5,SUM A B,1952
+PNC/2009/page_46.pdf-2,plan,table_4,SUB A B,2230
+AES/2016/page_191.pdf-3,plan,table_6,AVG A B,2246
+AES/2002/page_46.pdf-4,plan,table_3,SUB A C,2715
+ZBH/2003/page_40.pdf-1,plan,table_1,SUB B C,1871
+AAPL/2014/page_38.pdf-3,plan,table_3,SUB A C,1834
+SYY/2019/page_9.pdf-2,plan,table_1,SUB A C,1888
+PM/2015/page_127.pdf-4,plan,table_1,AVG A B,3450
+JPM/2018/page_110.pdf-2,plan,table_2,SUB A B,3450
+AES/2016/page_185.pdf-4,plan,table_6,SUB A B,2952
+MSI/2009/page_65.pdf-2,plan,table_1,DIV B C,3786
+AAPL/2008/page_78.pdf-2,plan,table_3,AVG A B,1849
+GS/2013/page_152.pdf-2,plan,table_1,SUB A B,1994
+C/2008/page_102.pdf-2,plan,table_2,SUB A B,1899
+AES/2015/page_117.pdf-2,plan,table_8,SUB D C,2518
+AMT/2005/page_85.pdf-1,plan,table_10,SUB A B,1746
+ABMD/2009/page_56.pdf-1,plan,table_2,SUM A B,3880
+ZBH/2003/page_58.pdf-4,plan,table_4,SUB A B,1932
+GIS/2012/page_64.pdf-1,plan,table_3,SUM A B,2444
+INTC/2013/page_29.pdf-3,plan,table_1,SUB B C,1707
+MRO/2004/page_36.pdf-2,plan,table_5,SUM A B,1803
+IP/2005/page_35.pdf-1,plan,table_1,SUB D C,3516
+LMT/2015/page_56.pdf-4,plan,table_1,AVG A B,2186
+BLL/2010/page_28.pdf-3,plan,table_1,SUM A B,3657
+IPG/2015/page_37.pdf-3,plan,table_2,SUB B C,2550
+AON/2009/page_46.pdf-2,plan,table_2,MIN A B,1559
+GS/2014/page_136.pdf-1,plan,table_2,MAX A B,2627
+MRO/2007/page_149.pdf-1,plan,table_4,SUB A B,2347
+HII/2017/page_104.pdf-3,plan,table_7,DIV A B,2824
+HOLX/2008/page_84.pdf-2,plan,table_8,SUM A B,4151
+MRO/2015/page_18.pdf-3,plan,table_6,SUM A B,3529
+HOLX/2010/page_124.pdf-1,plan,table_5,MUL A B,2410
+AES/2015/page_117.pdf-4,plan,table_1,SUB D C,4588
+C/2008/page_102.pdf-3,plan,table_1,SUB A B,3048
+GIS/2019/page_37.pdf-2,plan,table_6,SUM A B,5136
+LMT/2017/page_80.pdf-2,plan,table_3,SUB A B,3533
+BDX/2019/page_45.pdf-1,plan,table_2,DIV A B,3029
+AWK/2013/page_132.pdf-4,plan,table_1,SUB A B,2940
+DRE/2009/page_72.pdf-1,plan,table_2,SUM A B,2546
+PNC/2011/page_87.pdf-4,plan,table_6,SUM A B,3184
+MRO/2008/page_69.pdf-1,plan,table_1,SUB A C,3775
+AAPL/2003/page_24.pdf-2,plan,table_4,MAX A B,2288
+DISCA/2012/page_39.pdf-1,plan,table_1,SUB A C,2777
+SNA/2012/page_33.pdf-3,plan,table_6,DIV A B,3391
+MRO/2009/page_139.pdf-2,plan,table_3,MAX A B,4475
+STZ/2006/page_68.pdf-1,plan,table_6,DIV A B,1695
+AES/2015/page_117.pdf-1,plan,table_8,SUB D C,3591
+LMT/2005/page_40.pdf-2,plan,table_4,SUM A B,3450
+FIS/2007/page_94.pdf-2,plan,table_5,DIV A B,1768
+MS/2014/page_267.pdf-1,plan,table_1,SUB A B,2375
+MRO/2008/page_69.pdf-4,plan,table_2,SUB A B,2733
+HOLX/2008/page_142.pdf-2,plan,table_7,DIV A B,1597
+MRO/2007/page_134.pdf-3,plan,table_3,AVG A B,2123
+IP/2005/page_35.pdf-2,plan,table_1,SUB D C,4111
+VTR/2007/page_47.pdf-4,plan,table_3,SUB A B,2124
+CNP/2010/page_31.pdf-2,plan,table_3,MUL A B,2440
+LMT/2015/page_99.pdf-3,plan,table_7,SUB A B,2058
+ZBH/2003/page_40.pdf-2,plan,table_2,SUB B C,2183
+APD/2016/page_39.pdf-2,plan,table_1,MIN A B,2191
+IP/2005/page_19.pdf-2,plan,table_1,SUB B C,2254
+LMT/2005/page_40.pdf-1,plan,table_4,SUM A B,3196
+UNP/2011/page_21.pdf-1,plan,table_4,MAX A B,3604
+APD/2019/page_48.pdf-1,plan,table_1,AVG A B,2406
+HII/2017/page_124.pdf-4,plan,table_1,SUM A B,3118
+HOLX/2012/page_113.pdf-1,plan,table_3,MUL A B,2076
+HUM/2017/page_133.pdf-3,plan,table_1,MUL A B,2325
+IPG/2008/page_93.pdf-1,plan,table_5,DIV A E,3380
+PNC/2013/page_62.pdf-1,plan,table_6,SUB A B,2272
+CB/2010/page_200.pdf-1,plan,table_1,SUB D C,4120
+MAS/2018/page_35.pdf-1,plan,table_6,SUB B C,2331
+VNO/2012/page_84.pdf-2,plan,table_2,SUM A B,3175
+VTR/2007/page_47.pdf-3,plan,table_1,SUB B A,2850
+RCL/2014/page_17.pdf-2,plan,table_1,SUB C D,4933
+LMT/2015/page_56.pdf-2,plan,table_1,AVG A B,3025
+PM/2015/page_127.pdf-3,plan,table_4,AVG A B,2971
+AES/2002/page_46.pdf-3,plan,table_2,SUB A C,3003
+APD/2016/page_39.pdf-1,plan,table_3,MAX A B,2353
+LMT/2015/page_54.pdf-1,plan,table_1,AVG A B,1981
+MRO/2008/page_69.pdf-2,plan,table_1,SUB A C,2321
+LMT/2013/page_74.pdf-3,plan,table_3,SUB A C,1936
+AES/2016/page_185.pdf-2,plan,table_1,ADD A B,1424
+LMT/2016/page_48.pdf-4,plan,table_2,AVG A B,1874
+GS/2014/page_136.pdf-2,plan,table_1,MIN A B,2227
+C/2008/page_211.pdf-1,plan,table_1,SUB C A,2322
+ABMD/2007/page_52.pdf-2,plan,table_3,SUM A B,3357
+ADI/2011/page_81.pdf-2,plan,table_3,SUB A B,2417
+GS/2016/page_70.pdf-1,plan,table_11,SUB A B,3318
+JPM/2007/page_157.pdf-2,plan,table_6,SUB A B,2348
+GS/2016/page_70.pdf-2,plan,table_11,SUB A B,2936
+V/2008/page_17.pdf-2,plan,table_5,AVG A B,2568
+AON/2009/page_48.pdf-2,plan,table_3,MIN A B,2110
+AON/2011/page_134.pdf-3,plan,table_4,MAX A B,2461
+LMT/2015/page_99.pdf-1,plan,table_7,SUB A B,2639
+APD/2013/page_40.pdf-1,plan,table_4,AVG A B,2338
+GS/2013/page_152.pdf-3,plan,table_1,AVG A B,2542
+IP/2005/page_19.pdf-1,plan,table_1,SUB A B,1907
+BLL/2007/page_47.pdf-2,plan,table_1,MUL A C,3893
+LMT/2016/page_48.pdf-1,plan,table_1,AVG A B,3388
+AAPL/2014/page_38.pdf-4,plan,table_2,SUB A C,2473
+CNP/2010/page_31.pdf-1,plan,table_1,MUL A C,2502
+GPN/2017/page_77.pdf-1,plan,table_7,DIV A B,1968
+HIG/2008/page_318.pdf-3,plan,table_4,SUB A B,2204
+MRO/2006/page_33.pdf-3,plan,table_3,AVG A B,2315
+LMT/2017/page_80.pdf-3,plan,table_3,SUB B C,2538
+PM/2017/page_99.pdf-3,plan,table_6,SUB A B,3092
+DISCA/2012/page_39.pdf-2,plan,table_2,SUB A C,2492
+MAS/2018/page_35.pdf-2,plan,table_6,SUB A B,1965
+FBHS/2017/page_76.pdf-2,plan,table_6,MUL A B,1859
+CME/2017/page_97.pdf-1,plan,table_2,SUM A B,2712
+HOLX/2008/page_84.pdf-1,plan,table_1,SUM A B,4980
+ZBH/2003/page_58.pdf-2,plan,table_1,SUB A B,3709
+GS/2016/page_77.pdf-2,plan,table_1,SUM A B,5291
+AAPL/2014/page_38.pdf-1,plan,table_1,MAX A B,3910
+AAPL/2014/page_38.pdf-2,plan,table_2,SUB A B,4135
+SYY/2019/page_9.pdf-1,plan,table_1,SUB B C,4855
+AON/2009/page_46.pdf-1,plan,table_1,AVG A B,4936
+BLL/2007/page_35.pdf-2,plan,table_4,SUM A B,5359
+IPG/2008/page_21.pdf-4,plan,table_1,SUB B C,3589
+PM/2017/page_99.pdf-4,plan,table_6,SUB A B,3562
+JKHY/2014/page_30.pdf-1,plan,table_4,SUM A B,3557
+AAPL/2004/page_36.pdf-1,plan,table_3,MAX A B,2525
+IPG/2008/page_21.pdf-2,plan,table_4,SUM A B,3420
+VNO/2012/page_84.pdf-1,plan,table_3,SUM A B,3303
+ABMD/2009/page_56.pdf-2,plan,table_2,DIV B C,5586
+ABMD/2009/page_56.pdf-3,plan,table_1,DIV B C,5201
+IP/2009/page_37.pdf-3,plan,table_2,SUB B C,2609
+IP/2009/page_37.pdf-4,plan,table_1,AVG A B,2573
+LKQ/2018/page_83.pdf-2,plan,table_2,SUB A C,2003
+BLK/2012/page_37.pdf-3,plan,table_2,ADD A B,2703
+UNP/2013/page_44.pdf-2,plan,table_2,SUB B C,2631
+BLK/2012/page_37.pdf-4,plan,table_5,DIV A B,2810
+UNP/2013/page_44.pdf-3,plan,table_2,SUB A C,2264
+V/2008/page_17.pdf-1,direct,table_3,-673.0,3715
+PM/2017/page_38.pdf-1,direct,table_3,11503.000000000000,6594
+PNC/2013/page_207.pdf-1,direct,table_1,-1.0,5088
+CME/2017/page_97.pdf-5,direct,table_2,339235.00000000000,5800
+PNC/2013/page_62.pdf-2,direct,table_6,-464.0,3228
+AAPL/2004/page_36.pdf-2,direct,table_3,-551.0,2626
+LMT/2013/page_74.pdf-4,direct,table_3,326.50000000000004,3721
+MSI/2006/page_61.pdf-3,direct,table_1,1451.0000000000004,5627
+AMT/2005/page_105.pdf-2,direct,table_5,-1260509.0,3591
+PNC/2009/page_46.pdf-2,direct,table_4,-0.0,2998
+AES/2016/page_191.pdf-3,direct,table_6,-13.0,3006
+AES/2002/page_46.pdf-4,direct,table_3,17.843570411000001,6807
+ZBH/2003/page_40.pdf-1,direct,table_1,-1.9,2877
+AAPL/2014/page_38.pdf-3,direct,table_3,-11027.0,3628
+SYY/2019/page_9.pdf-2,direct,table_1,-1.0,2617
+PM/2015/page_127.pdf-4,direct,table_1,-3929.0,4089
+JPM/2018/page_110.pdf-2,direct,table_2,2018.0,3989
+AES/2016/page_185.pdf-4,direct,table_6,1.5,2627
+MSI/2009/page_65.pdf-2,direct,table_1,41.0,5355
+AAPL/2008/page_78.pdf-2,direct,table_3,2008,3078
+GS/2013/page_152.pdf-2,direct,table_1,-383.0,3717
+C/2008/page_102.pdf-2,direct,table_2,-13.0,3049
+AES/2015/page_117.pdf-2,direct,table_8,-380.0,3296
+AMT/2005/page_85.pdf-1,direct,table_10,3451276.0000000000,3763
+ABMD/2009/page_56.pdf-1,direct,table_2,-9457.0,8089
+ZBH/2003/page_58.pdf-4,direct,table_4,2003.7,3996
+GIS/2012/page_64.pdf-1,direct,table_3,-1.09,3178
+INTC/2013/page_29.pdf-3,direct,table_1,-16.7,4758
+MRO/2004/page_36.pdf-2,direct,table_5,20.0,3469
+IP/2005/page_35.pdf-1,direct,table_1,2330.0,5195
+LMT/2015/page_56.pdf-4,direct,table_1,-1.0,3935
+BLL/2010/page_28.pdf-3,direct,table_1,178.93,5771
+IPG/2015/page_37.pdf-3,direct,table_2,-117.5,3742
+AON/2009/page_46.pdf-2,direct,table_2,900.0,3174
+GS/2014/page_136.pdf-1,direct,table_2,6999.0,4088
+MRO/2007/page_149.pdf-1,direct,table_4,-323.0,3101
+HII/2017/page_104.pdf-3,direct,table_7,1.00,2937
+HOLX/2008/page_84.pdf-2,direct,table_8,-156571.0000000000,6292
+MRO/2015/page_18.pdf-3,direct,table_6,1278.0,3416
+HOLX/2010/page_124.pdf-1,direct,table_5,-32.5,1708
+AES/2015/page_117.pdf-4,direct,table_1,343.0,2944
+C/2008/page_102.pdf-3,direct,table_1,-11.0,2110
+GIS/2019/page_37.pdf-2,direct,table_6,-1.4,4635
+LMT/2017/page_80.pdf-2,direct,table_3,-12.1,2395
+BDX/2019/page_45.pdf-1,direct,table_2,-1.7,2285
+AWK/2013/page_132.pdf-4,direct,table_1,1373.0,2376
+DRE/2009/page_72.pdf-1,direct,table_2,9.32,2133
+PNC/2011/page_87.pdf-4,direct,table_6,10723.0,3071
+MRO/2008/page_69.pdf-1,direct,table_1,145.293387,4351
+AAPL/2003/page_24.pdf-2,direct,table_4,27.9,1860
+DISCA/2012/page_39.pdf-1,direct,table_1,-13.0,2374
+SNA/2012/page_33.pdf-3,direct,table_6,1.8726,3616
+MRO/2009/page_139.pdf-2,direct,table_3,-242.0,4440
+STZ/2006/page_68.pdf-1,direct,table_6,1.5,2452
+AES/2015/page_117.pdf-1,direct,table_8,-380.0,3691
+LMT/2005/page_40.pdf-2,direct,table_4,100.00000000000001,5811
+FIS/2007/page_94.pdf-2,direct,table_5,-0.26,1910
+MS/2014/page_267.pdf-1,direct,table_1,1945.0000000000000,6255
+MRO/2008/page_69.pdf-4,direct,table_2,145.29000000000001,6131
+HOLX/2008/page_142.pdf-2,direct,table_7,-0.81,2548
+MRO/2007/page_134.pdf-3,direct,table_3,5.3,2421
+IP/2005/page_35.pdf-2,direct,table_1,1181.0,4713
+VTR/2007/page_47.pdf-4,direct,table_3,-16288000.0,4389
+CNP/2010/page_31.pdf-2,direct,table_3,-1.09,3427
+LMT/2015/page_99.pdf-3,direct,table_7,-9119.0,6235
+ZBH/2003/page_40.pdf-2,direct,table_2,-1.8,2824
+APD/2016/page_39.pdf-2,direct,table_1,158.1,3046
+IP/2005/page_19.pdf-2,direct,table_1,1734.0,4310
+LMT/2005/page_40.pdf-1,direct,table_4,100.00000000000001,9585
+UNP/2011/page_21.pdf-1,direct,table_4,-1.05,4522
+APD/2019/page_48.pdf-1,direct,table_1,1422.7,2345
+HII/2017/page_124.pdf-4,direct,table_1,448859.0,3966
+HOLX/2012/page_113.pdf-1,direct,table_3,-0.999999,3158
+HUM/2017/page_133.pdf-3,direct,table_1,170.0,2219
+IPG/2008/page_93.pdf-1,direct,table_5,2.200000,4016
+PNC/2013/page_62.pdf-1,direct,table_6,-864.0,4537
+CB/2010/page_200.pdf-1,direct,table_1,11798.0,6238
+MAS/2018/page_35.pdf-1,direct,table_6,15.700000000000001,5656
+VNO/2012/page_84.pdf-2,direct,table_2,-2.0,2697
+VTR/2007/page_47.pdf-3,direct,table_1,-1.0,3251
+RCL/2014/page_17.pdf-2,direct,table_1,-13.11,5662
+LMT/2015/page_56.pdf-2,direct,table_1,-1.0,3635
+PM/2015/page_127.pdf-3,direct,table_4,-9402.000000000003,8965
+AES/2002/page_46.pdf-3,direct,table_2,1.09,3058
+APD/2016/page_39.pdf-1,direct,table_3,125.1,2648
+LMT/2015/page_54.pdf-1,direct,table_1,6795.0,2641
+MRO/2008/page_69.pdf-2,direct,table_1,-11.12,3038
+LMT/2013/page_74.pdf-3,direct,table_3,328.40000000000004,4967
+AES/2016/page_185.pdf-2,direct,table_1,618.00000000000005,4562
+LMT/2016/page_48.pdf-4,direct,table_2,1649.0,3376
+GS/2014/page_136.pdf-2,direct,table_1,-8683.0,4092
+C/2008/page_211.pdf-1,direct,table_1,26020.0,5887
+ABMD/2007/page_52.pdf-2,direct,table_3,-1.0,6433
+ADI/2011/page_81.pdf-2,direct,table_3,26410.000000000004,7319
+GS/2016/page_70.pdf-1,direct,table_11,34400.0,3942
+JPM/2007/page_157.pdf-2,direct,table_6,3133.0000000000004,5630
+GS/2016/page_70.pdf-2,direct,table_11,36800.0,4090
+V/2008/page_17.pdf-2,direct,table_5,-58.0,3261
+AON/2009/page_48.pdf-2,direct,table_3,13.4,2747
+AON/2011/page_134.pdf-3,direct,table_4,11287.0,3507
+LMT/2015/page_99.pdf-1,direct,table_7,-9119.0,3582
+APD/2013/page_40.pdf-1,direct,table_4,-1365.9,3668
+GS/2013/page_152.pdf-3,direct,table_1,-113.3,3771
+IP/2005/page_19.pdf-1,direct,table_1,-117.0,3347
+BLL/2007/page_47.pdf-2,direct,table_1,-126.1000000000000,7575
+LMT/2016/page_48.pdf-1,direct,table_1,14920.0,3313
+AAPL/2014/page_38.pdf-4,direct,table_2,-4037.0,2876
+CNP/2010/page_31.pdf-1,direct,table_1,-1.09,2436
+GPN/2017/page_77.pdf-1,direct,table_7,-0.10,1776
+HIG/2008/page_318.pdf-3,direct,table_4,-2138.0,2107
+MRO/2006/page_33.pdf-3,direct,table_3,1.25,1654
+LMT/2017/page_80.pdf-3,direct,table_3,-12.1,2096
+PM/2017/page_99.pdf-3,direct,table_6,1553.0000000000001,4076
+DISCA/2012/page_39.pdf-2,direct,table_2,-246.0,2468
+MAS/2018/page_35.pdf-2,direct,table_6,15.100000000000001,3577
+FBHS/2017/page_76.pdf-2,direct,table_6,12.5,1845
+CME/2017/page_97.pdf-1,direct,table_2,339235.0,2921
+HOLX/2008/page_84.pdf-1,direct,table_1,-109436.0,4383
+ZBH/2003/page_58.pdf-2,direct,table_1,384.30000000000004,4351
+GS/2016/page_77.pdf-2,direct,table_1,-1.44,2617
+AAPL/2014/page_38.pdf-1,direct,table_1,2014,2398
+AAPL/2014/page_38.pdf-2,direct,table_2,20624.0,2976
+SYY/2019/page_9.pdf-1,direct,table_1,-0.01,2878
+AON/2009/page_46.pdf-1,direct,table_1,2009.0,3074
+BLL/2007/page_35.pdf-2,direct,table_4,-180000000.0,5414
+IPG/2008/page_21.pdf-4,direct,table_1,-25.99,3152
+PM/2017/page_99.pdf-4,direct,table_6,1553.0000000000000,5750
+JKHY/2014/page_30.pdf-1,direct,table_4,236.98,2992
+AAPL/2004/page_36.pdf-1,direct,table_3,2259.0,2594
+IPG/2008/page_21.pdf-2,direct,table_4,-114885.8,3956
+VNO/2012/page_84.pdf-1,direct,table_3,110.0,3183
+ABMD/2009/page_56.pdf-2,direct,table_2,-1.0,4013
+ABMD/2009/page_56.pdf-3,direct,table_1,-1518.0,4765
+IP/2009/page_37.pdf-3,direct,table_2,-112.0,3289
+IP/2009/page_37.pdf-4,direct,table_1,2009.0,2787
+LKQ/2018/page_83.pdf-2,direct,table_2,-14467.0,3058
+BLK/2012/page_37.pdf-3,direct,table_2,-1.2164,3432
+UNP/2013/page_44.pdf-2,direct,table_2,-5.0,2705
+BLK/2012/page_37.pdf-4,direct,table_5,298024.0,3556
+UNP/2013/page_44.pdf-3,direct,table_2,41.0,2543

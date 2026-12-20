@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>数据与智能体实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162e40;background:#f4f6f5;font:15px/1.68 system-ui,"Microsoft YaHei",sans-serif}header{background:#102f3f;color:#fff}main,.bar{max-width:1020px;padding:0 25px;margin:auto}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:19px}.sig{font:bold 16px/1.5 Georgia,serif;letter-spacing:1.4px}.mark{color:#77d3bc;margin-right:10px}nav{display:flex;gap:21px;flex-wrap:wrap}button,select,input{font:inherit;color:inherit;border:1px solid #ccd8da;background:white;padding:9px 13px;border-radius:7px;min-width:0}button,summary,select{cursor:pointer}button:hover{border-color:#087f73}nav button{border:0;background:none;color:#b9d0d6;padding:5px 0;border-radius:0;border-bottom:2px solid transparent}nav button.on{color:white;border-color:#72d5b6}section{padding:38px 0}h1{font-size:29px;line-height:1.4;letter-spacing:.3px;margin:0 0 9px}h2{font-size:18px;margin:0 0 13px}p{margin:0 0 15px}small,.muted{color:#536976;font-size:14px}article{background:white;border:1px solid #dbe2e2;padding:23px 25px;border-radius:11px;margin:18px 0;box-shadow:0 3px 8px #142a3610}form,.line{display:flex;gap:10px;flex-wrap:wrap;align-items:end}#q{flex:1;min-width:170px}button.submit{background:#066f64;color:white;border-color:#066f64;padding-inline:23px}.examples{display:flex;flex-wrap:wrap;gap:6px 15px;margin-top:11px}.examples button{font-size:13px;background:none;border:0;padding:0;color:#066f64;text-align:left}.value{font:bold 31px Georgia;color:#076a60;letter-spacing:.3px}.metrics{display:flex;gap:12px 36px;flex-wrap:wrap;padding:15px 0}.metrics span{display:block;color:#536976;font-size:13px;margin-bottom:6px}.metrics div{min-width:100px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}td,th{padding:8px 10px;border-bottom:1px solid #e1e7e6}th{color:#49606e;font-weight:500;background:#f7f9f9}td:first-child,th:first-child{text-align:left}.scroll{overflow-x:auto}details{margin-top:18px}summary{color:#066f64}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5f5;padding:13px;font-size:13px}img{width:100%;display:block}label{flex:1;font-size:13px;color:#455965}label input,label select{display:block;width:100%;font-size:16px;margin-top:6px}#cases{width:100%}.error{color:#a63f12}.eyebrow{color:#09796c;font-size:12px;font-weight:650;letter-spacing:2px;margin-bottom:8px}.badge{color:#09675d;background:#e9f5f0;padding:2px 9px;border-radius:5px;font-size:13px}.note{padding-top:13px;color:#516773;font-size:13px}#passage{overflow-wrap:anywhere}footer{border-top:1px solid #c8d2d5;padding:16px 0 30px;color:#5b717a;font-size:13px}@media(max-width:650px){.bar{display:block;padding:14px 16px}nav{margin-top:12px;gap:18px}main{padding:0 15px}section{padding:25px 0}article{padding:16px}h1{font-size:23px}label{min-width:42%}form button.submit{flex:1;min-width:100%}.value{font-size:26px}.metrics{gap:12px 20px}}
+</style>
+<header><div class="bar"><div class="sig"><span class="mark">◩</span> DECISION SCIENCE LAB</div><nav><button class="on">订单诊断</button><button>实验设计</button><button>评测回放</button></nav></div></header>
+<main>
+<section><div class="eyebrow">01　OLIST　/　巴西电商</div><h1>哪个州对晚到率变化影响最大？</h1><p class="muted">按下单月查询 2017 年 1 月至 2018 年 7 月的订单。比较支持环比，比例指标可按州拆解。</p>
+<article><form id="query"><input aria-label="分析问题" id="q" value="2018年3月晚到率为什么变化" maxlength="180" required><button class="submit">运行分析</button></form>
+<div class="examples"><button>2018年2月取消率按州拆解</button><button>2018年5月SP州晚到率</button><button>2018年3月有多少笔送晚了</button><button>2018年4月退款率</button></div></article>
+<article id="answer" aria-live="polite"></article></section>
+<section hidden><div class="eyebrow">02　HILLSTROM　/　邮件营销</div><h1>每组需要多少人？</h1><p class="muted">两组等额，双侧显著性水平 5%。多次查看时用 Bonferroni 分配显著性水平。下方历史实验保持原设定。</p>
+<article><form id="design"><label>基线访问率 %<input id="base" type="number" min=".01" max="99" step=".01" value="10" required></label><label>目标增量（百分点）<input id="lift" type="number" min=".01" max="89" step=".01" value="1" required></label><label>检验功效 %<select id="power"><option>80</option><option>90</option><option>95</option></select></label><label>计划查看次数<select id="looks"><option>1</option><option>2</option><option>4</option><option>8</option></select></label><button class="submit">计算</button></form>
+<div id="sample" aria-live="polite" class="metrics"></div></article>
+<article><h2>6.4 万人实验与重复查看风险</h2><img src="/trial.svg" alt="访问率效应与 A/A 重放误报率"><div class="note">左图比较两类邮件相对不发邮件的访问率变化。右图基于真实访问标签重随机化 2,000 次，展示三种停止规则下的误报率。</div></article></section>
+<section hidden><div class="eyebrow">03　FINQA　/　企业报告</div><h1>从检索证据追到工具执行</h1><p class="muted">回放 140 道单表行、单运算题。成功需要数值与证据同时匹配。模型输出和评测记录保存在本机。</p>
+<article><div class="line"><label>按参数检查组筛选<select id="filter"><option value="">全部</option><option value="correct">正确</option><option value="retrieval">检索错行</option><option value="invalid">调用无效</option><option value="operation">操作错误</option><option value="value">数值错误</option></select></label><label style="flex:2">题目编号<select id="cases"></select></label></div><div id="result"></div></article>
+<article><h2>七种方案的成功与错误分布</h2><img src="/eval.svg" alt="逐步核对证据命中、调用、运算和数值"><div class="note">逐题按首个失败环节归类。直答方案没有可观察的运算指令，证据命中后仍答错的题归入数值错误。</div></article>
+<article><h2>整套开发集 · 883 题的页内证据检索</h2><img src="/retrieval.svg" alt="检索方法与不同来源证据召回率"></article></section>
+<footer>公开历史数据　·　CPU 本地执行　·　回放与实时模型分开标记　·　实验用途</footer></main>
+<script>
+const $=id=>document.getElementById(id),tabs=[...document.querySelectorAll('nav button')];
+const el=(name,text,cls='')=>{let n=document.createElement(name);n.textContent=text;n.className=cls;return n};
+function cards(items){let line=el('div','','metrics');items.forEach(([label,s])=>{let box=el('div','');box.append(el('span',label),el('b',s,'value'));line.append(box)});return line}
+function table(head,rows){let wrap=el('div','','scroll'),t=el('table','');[head,...rows].forEach((r,i)=>{let tr=el('tr','');r.forEach(v=>tr.append(el(i?'td':'th',v)));t.append(tr)});wrap.append(t);return wrap}
+async function get(path,params={}){let r=await fetch('/'+path+'?'+new URLSearchParams(params)),d=await r.json();if(d.error)throw Error(d.error);return d}
+let records;
+tabs.forEach((b,i)=>b.onclick=()=>{tabs.forEach(t=>t.classList.toggle('on',t===b));document.querySelectorAll('section').forEach((s,j)=>s.hidden=i!==j);if(i===2&&!records)loadCases()});
+const fmt=v=>v.toLocaleString('zh-CN',{maximumFractionDigits:3});
+async function run(){let box=$('answer');box.replaceChildren(el('span','正在核对…'));try{let d=await get('query',{q:$('q').value});box.replaceChildren(el('span',d.origin,'badge'),cards([[d.metric+' / '+d.unit,fmt(d.current)],['下单量',fmt(d.orders)],['签收量',fmt(d.delivered)],['SQL 次数',d.calls.length]]),el('p',d.text),el('p',d.definition,'muted'));
+if(d.pieces.length){box.append(table(['州','州内贡献','结构贡献','合计（百分点）'],d.pieces.slice(0,6).map(p=>[p.state,fmt(p.within),fmt(p.mix),fmt(p.total)])),el('div','按绝对贡献展示前六个州。全量加总核对误差小于 0.000001 个百分点。','note'))}
+let det=el('details','');det.append(el('summary','查看工具顺序与参数化 SQL'),el('pre',d.trace.join(' → ')));d.calls.forEach(c=>det.append(el('pre',c.query+'\n'+JSON.stringify(c.params))));box.append(det)
+}catch(e){box.replaceChildren(el('p',e.message,'error'))}}
+$('query').onsubmit=e=>{e.preventDefault();run()};document.querySelectorAll('.examples button').forEach(b=>b.onclick=()=>{$('q').value=b.textContent;run()});
+async function design(){try{let d=await get('design',{p:$('base').value,lift:$('lift').value,power:$('power').value,looks:$('looks').value});$('sample').replaceChildren(cards([['每组人数',fmt(d.n)],['两组合计',fmt(2*d.n)]]))}catch(e){$('sample').textContent='请检查目标增量与基线之和是否小于 100%。'}}
+$('design').onsubmit=e=>{e.preventDefault();design()};
+async function loadCases(){try{records=await get('records');filterCases()}catch(e){$('result').textContent=e.message}}
+function filterCases(){let names=Object.keys(records).filter(k=>!$('filter').value||records[k].checked.error===$('filter').value);$('cases').replaceChildren(...names.map(v=>new Option(v,v)));showCase()}
+async function showCase(){let id=$('cases').value,r=records[id],box=$('result');if(!r){box.textContent='此类暂无记录';return}
+let a=await get('question',{id,key:r.plan_call.key});if(id!==$('cases').value)return;
+let labels={bm25_rule:'BM25 + 规则',rank_rule:'结构排序 + 规则',direct:'模型直答',calculator:'模型 + 计算器',checked:'增加参数检查',specialist:'轻量分类器',routed:'置信度路由'};
+const verdict={correct:'正确',invalid:'调用无效',retrieval:'检索错行',value:'数值错误',operation:'操作错误'};
+const yn=v=>v==='1'?'是':'否';
+box.replaceChildren(el('h2',a.text),table(['方案','调用或直答','证据命中','数值正确','结果'],Object.keys(labels).map(k=>[labels[k],k==='direct'?r.direct_call.output:r[k].call,yn(r[k].hit),yn(r[k].numeric),verdict[r[k].error]])));
+if(a.evidence)box.append(el('pre',r.plan_call.key+'　'+a.evidence+'\n参考数值 '+a.target))}
+$('filter').onchange=filterCases;$('cases').onchange=showCase;run();design();
+</script></html>

@@ -6,7 +6,10 @@ import sqlite3
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
-from model import LABELS
+if __package__:
+    from .model import LABELS
+else:
+    from model import LABELS
 
 CUBE = Path(__file__).resolve().parents[1] / "delivery_risk/results/monthly.csv"
 STATES = {

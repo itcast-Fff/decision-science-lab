@@ -1,0 +1,981 @@
+id,page,method,operation,hit,valid,op_match,numeric,grounded,error,llm,changed,call
+V/2008/page_17.pdf-1,V/2008/page_17.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,AVG A B
+V/2008/page_17.pdf-1,V/2008/page_17.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,AVG A B
+V/2008/page_17.pdf-1,V/2008/page_17.pdf,direct,DIV,1,1,,0,0,value,1,0,
+V/2008/page_17.pdf-1,V/2008/page_17.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,AVG A B
+V/2008/page_17.pdf-1,V/2008/page_17.pdf,checked,DIV,1,1,0,0,0,operation,1,0,AVG A B
+V/2008/page_17.pdf-1,V/2008/page_17.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+V/2008/page_17.pdf-1,V/2008/page_17.pdf,routed,DIV,1,1,0,0,0,operation,1,0,AVG A B
+PM/2017/page_38.pdf-1,PM/2017/page_38.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PM/2017/page_38.pdf-1,PM/2017/page_38.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PM/2017/page_38.pdf-1,PM/2017/page_38.pdf,direct,SUB,1,1,,0,0,value,1,0,
+PM/2017/page_38.pdf-1,PM/2017/page_38.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PM/2017/page_38.pdf-1,PM/2017/page_38.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PM/2017/page_38.pdf-1,PM/2017/page_38.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PM/2017/page_38.pdf-1,PM/2017/page_38.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PNC/2013/page_207.pdf-1,PNC/2013/page_207.pdf,bm25_rule,DIV,1,1,1,1,1,correct,0,0,DIV A B
+PNC/2013/page_207.pdf-1,PNC/2013/page_207.pdf,rank_rule,DIV,1,1,1,1,1,correct,0,0,DIV A B
+PNC/2013/page_207.pdf-1,PNC/2013/page_207.pdf,direct,DIV,1,1,,0,0,value,1,0,
+PNC/2013/page_207.pdf-1,PNC/2013/page_207.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUM A B
+PNC/2013/page_207.pdf-1,PNC/2013/page_207.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUM A B
+PNC/2013/page_207.pdf-1,PNC/2013/page_207.pdf,specialist,DIV,1,1,1,1,1,correct,0,0,DIV A B
+PNC/2013/page_207.pdf-1,PNC/2013/page_207.pdf,routed,DIV,1,1,1,1,1,correct,0,0,DIV A B
+CME/2017/page_97.pdf-5,CME/2017/page_97.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CME/2017/page_97.pdf-5,CME/2017/page_97.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CME/2017/page_97.pdf-5,CME/2017/page_97.pdf,direct,SUB,1,1,,0,0,value,1,0,
+CME/2017/page_97.pdf-5,CME/2017/page_97.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+CME/2017/page_97.pdf-5,CME/2017/page_97.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+CME/2017/page_97.pdf-5,CME/2017/page_97.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CME/2017/page_97.pdf-5,CME/2017/page_97.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PNC/2013/page_62.pdf-2,PNC/2013/page_62.pdf,bm25_rule,ADD,1,1,0,1,1,correct,0,0,SUM A B
+PNC/2013/page_62.pdf-2,PNC/2013/page_62.pdf,rank_rule,ADD,1,1,0,1,1,correct,0,0,SUM A B
+PNC/2013/page_62.pdf-2,PNC/2013/page_62.pdf,direct,ADD,1,1,,0,0,value,1,0,
+PNC/2013/page_62.pdf-2,PNC/2013/page_62.pdf,calculator,ADD,1,1,0,0,0,operation,1,0,SUB A B
+PNC/2013/page_62.pdf-2,PNC/2013/page_62.pdf,checked,ADD,1,1,0,0,0,operation,1,0,SUB A B
+PNC/2013/page_62.pdf-2,PNC/2013/page_62.pdf,specialist,ADD,1,1,1,1,1,correct,0,0,ADD A B
+PNC/2013/page_62.pdf-2,PNC/2013/page_62.pdf,routed,ADD,1,1,0,0,0,operation,1,0,SUB A B
+AAPL/2004/page_36.pdf-2,AAPL/2004/page_36.pdf,bm25_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+AAPL/2004/page_36.pdf-2,AAPL/2004/page_36.pdf,rank_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+AAPL/2004/page_36.pdf-2,AAPL/2004/page_36.pdf,direct,SUB,0,1,,0,0,retrieval,1,0,
+AAPL/2004/page_36.pdf-2,AAPL/2004/page_36.pdf,calculator,SUB,0,1,1,0,0,retrieval,1,0,SUB A B
+AAPL/2004/page_36.pdf-2,AAPL/2004/page_36.pdf,checked,SUB,0,1,1,0,0,retrieval,1,0,SUB A B
+AAPL/2004/page_36.pdf-2,AAPL/2004/page_36.pdf,specialist,SUB,0,1,0,0,0,retrieval,0,0,DIV A B
+AAPL/2004/page_36.pdf-2,AAPL/2004/page_36.pdf,routed,SUB,0,1,1,0,0,retrieval,1,0,SUB A B
+LMT/2013/page_74.pdf-4,LMT/2013/page_74.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+LMT/2013/page_74.pdf-4,LMT/2013/page_74.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+LMT/2013/page_74.pdf-4,LMT/2013/page_74.pdf,direct,SUB,1,1,,0,0,value,1,0,
+LMT/2013/page_74.pdf-4,LMT/2013/page_74.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A C
+LMT/2013/page_74.pdf-4,LMT/2013/page_74.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB A B
+LMT/2013/page_74.pdf-4,LMT/2013/page_74.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2013/page_74.pdf-4,LMT/2013/page_74.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+MSI/2006/page_61.pdf-3,MSI/2006/page_61.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+MSI/2006/page_61.pdf-3,MSI/2006/page_61.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+MSI/2006/page_61.pdf-3,MSI/2006/page_61.pdf,direct,DIV,1,1,,0,0,value,1,0,
+MSI/2006/page_61.pdf-3,MSI/2006/page_61.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUM A B
+MSI/2006/page_61.pdf-3,MSI/2006/page_61.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUM A B
+MSI/2006/page_61.pdf-3,MSI/2006/page_61.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+MSI/2006/page_61.pdf-3,MSI/2006/page_61.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+AMT/2005/page_105.pdf-2,AMT/2005/page_105.pdf,bm25_rule,ADD,1,1,0,1,1,correct,0,0,SUM A B
+AMT/2005/page_105.pdf-2,AMT/2005/page_105.pdf,rank_rule,ADD,1,1,0,1,1,correct,0,0,SUM A B
+AMT/2005/page_105.pdf-2,AMT/2005/page_105.pdf,direct,ADD,1,1,,0,0,value,1,0,
+AMT/2005/page_105.pdf-2,AMT/2005/page_105.pdf,calculator,ADD,1,1,0,1,1,correct,1,0,SUM A B
+AMT/2005/page_105.pdf-2,AMT/2005/page_105.pdf,checked,ADD,1,1,0,1,1,correct,1,0,SUM A B
+AMT/2005/page_105.pdf-2,AMT/2005/page_105.pdf,specialist,ADD,1,1,0,0,0,operation,0,0,MUL A B
+AMT/2005/page_105.pdf-2,AMT/2005/page_105.pdf,routed,ADD,1,1,0,1,1,correct,1,0,SUM A B
+PNC/2009/page_46.pdf-2,PNC/2009/page_46.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PNC/2009/page_46.pdf-2,PNC/2009/page_46.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PNC/2009/page_46.pdf-2,PNC/2009/page_46.pdf,direct,SUB,1,1,,0,0,value,1,0,
+PNC/2009/page_46.pdf-2,PNC/2009/page_46.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PNC/2009/page_46.pdf-2,PNC/2009/page_46.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PNC/2009/page_46.pdf-2,PNC/2009/page_46.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PNC/2009/page_46.pdf-2,PNC/2009/page_46.pdf,routed,SUB,1,1,1,1,1,correct,1,0,SUB A B
+AES/2016/page_191.pdf-3,AES/2016/page_191.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AES/2016/page_191.pdf-3,AES/2016/page_191.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AES/2016/page_191.pdf-3,AES/2016/page_191.pdf,direct,AVG,1,1,,0,0,value,1,0,
+AES/2016/page_191.pdf-3,AES/2016/page_191.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+AES/2016/page_191.pdf-3,AES/2016/page_191.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+AES/2016/page_191.pdf-3,AES/2016/page_191.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AES/2016/page_191.pdf-3,AES/2016/page_191.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AES/2002/page_46.pdf-4,AES/2002/page_46.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2002/page_46.pdf-4,AES/2002/page_46.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2002/page_46.pdf-4,AES/2002/page_46.pdf,direct,SUB,1,1,,0,0,value,1,0,
+AES/2002/page_46.pdf-4,AES/2002/page_46.pdf,calculator,SUB,1,0,1,0,0,invalid,1,0,SUB A C
+AES/2002/page_46.pdf-4,AES/2002/page_46.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB A B
+AES/2002/page_46.pdf-4,AES/2002/page_46.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2002/page_46.pdf-4,AES/2002/page_46.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ZBH/2003/page_40.pdf-1,ZBH/2003/page_40.pdf,bm25_rule,SUB,0,0,0,0,0,retrieval,0,0,
+ZBH/2003/page_40.pdf-1,ZBH/2003/page_40.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+ZBH/2003/page_40.pdf-1,ZBH/2003/page_40.pdf,direct,SUB,1,1,,0,0,value,1,0,
+ZBH/2003/page_40.pdf-1,ZBH/2003/page_40.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB B C
+ZBH/2003/page_40.pdf-1,ZBH/2003/page_40.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB A C
+ZBH/2003/page_40.pdf-1,ZBH/2003/page_40.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A C
+ZBH/2003/page_40.pdf-1,ZBH/2003/page_40.pdf,routed,SUB,1,1,1,1,1,correct,1,0,SUB A C
+AAPL/2014/page_38.pdf-3,AAPL/2014/page_38.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+AAPL/2014/page_38.pdf-3,AAPL/2014/page_38.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+AAPL/2014/page_38.pdf-3,AAPL/2014/page_38.pdf,direct,SUB,1,1,,0,0,value,1,0,
+AAPL/2014/page_38.pdf-3,AAPL/2014/page_38.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A C
+AAPL/2014/page_38.pdf-3,AAPL/2014/page_38.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A C
+AAPL/2014/page_38.pdf-3,AAPL/2014/page_38.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A C
+AAPL/2014/page_38.pdf-3,AAPL/2014/page_38.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A C
+SYY/2019/page_9.pdf-2,SYY/2019/page_9.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+SYY/2019/page_9.pdf-2,SYY/2019/page_9.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+SYY/2019/page_9.pdf-2,SYY/2019/page_9.pdf,direct,SUB,1,1,,0,0,value,1,0,
+SYY/2019/page_9.pdf-2,SYY/2019/page_9.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A C
+SYY/2019/page_9.pdf-2,SYY/2019/page_9.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB A B
+SYY/2019/page_9.pdf-2,SYY/2019/page_9.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+SYY/2019/page_9.pdf-2,SYY/2019/page_9.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PM/2015/page_127.pdf-4,PM/2015/page_127.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+PM/2015/page_127.pdf-4,PM/2015/page_127.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+PM/2015/page_127.pdf-4,PM/2015/page_127.pdf,direct,AVG,1,1,,0,0,value,1,0,
+PM/2015/page_127.pdf-4,PM/2015/page_127.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+PM/2015/page_127.pdf-4,PM/2015/page_127.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+PM/2015/page_127.pdf-4,PM/2015/page_127.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+PM/2015/page_127.pdf-4,PM/2015/page_127.pdf,routed,AVG,1,1,1,1,1,correct,1,0,AVG A B
+JPM/2018/page_110.pdf-2,JPM/2018/page_110.pdf,bm25_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+JPM/2018/page_110.pdf-2,JPM/2018/page_110.pdf,rank_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+JPM/2018/page_110.pdf-2,JPM/2018/page_110.pdf,direct,SUB,0,1,,0,0,retrieval,1,0,
+JPM/2018/page_110.pdf-2,JPM/2018/page_110.pdf,calculator,SUB,0,1,1,0,0,retrieval,1,0,SUB A B
+JPM/2018/page_110.pdf-2,JPM/2018/page_110.pdf,checked,SUB,0,1,1,0,0,retrieval,1,0,SUB A B
+JPM/2018/page_110.pdf-2,JPM/2018/page_110.pdf,specialist,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+JPM/2018/page_110.pdf-2,JPM/2018/page_110.pdf,routed,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+AES/2016/page_185.pdf-4,AES/2016/page_185.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2016/page_185.pdf-4,AES/2016/page_185.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2016/page_185.pdf-4,AES/2016/page_185.pdf,direct,SUB,1,1,,0,0,value,1,0,
+AES/2016/page_185.pdf-4,AES/2016/page_185.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+AES/2016/page_185.pdf-4,AES/2016/page_185.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+AES/2016/page_185.pdf-4,AES/2016/page_185.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2016/page_185.pdf-4,AES/2016/page_185.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+MSI/2009/page_65.pdf-2,MSI/2009/page_65.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+MSI/2009/page_65.pdf-2,MSI/2009/page_65.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+MSI/2009/page_65.pdf-2,MSI/2009/page_65.pdf,direct,DIV,1,1,,0,0,value,1,0,
+MSI/2009/page_65.pdf-2,MSI/2009/page_65.pdf,calculator,DIV,1,1,1,0,0,value,1,0,DIV B C
+MSI/2009/page_65.pdf-2,MSI/2009/page_65.pdf,checked,DIV,1,1,1,0,0,value,1,0,DIV B C
+MSI/2009/page_65.pdf-2,MSI/2009/page_65.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+MSI/2009/page_65.pdf-2,MSI/2009/page_65.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+AAPL/2008/page_78.pdf-2,AAPL/2008/page_78.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AAPL/2008/page_78.pdf-2,AAPL/2008/page_78.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AAPL/2008/page_78.pdf-2,AAPL/2008/page_78.pdf,direct,AVG,1,1,,0,0,value,1,0,
+AAPL/2008/page_78.pdf-2,AAPL/2008/page_78.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+AAPL/2008/page_78.pdf-2,AAPL/2008/page_78.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+AAPL/2008/page_78.pdf-2,AAPL/2008/page_78.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AAPL/2008/page_78.pdf-2,AAPL/2008/page_78.pdf,routed,AVG,1,1,1,1,1,correct,1,0,AVG A B
+GS/2013/page_152.pdf-2,GS/2013/page_152.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2013/page_152.pdf-2,GS/2013/page_152.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2013/page_152.pdf-2,GS/2013/page_152.pdf,direct,SUB,1,1,,0,0,value,1,0,
+GS/2013/page_152.pdf-2,GS/2013/page_152.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+GS/2013/page_152.pdf-2,GS/2013/page_152.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+GS/2013/page_152.pdf-2,GS/2013/page_152.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2013/page_152.pdf-2,GS/2013/page_152.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+C/2008/page_102.pdf-2,C/2008/page_102.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+C/2008/page_102.pdf-2,C/2008/page_102.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+C/2008/page_102.pdf-2,C/2008/page_102.pdf,direct,SUB,1,1,,0,0,value,1,0,
+C/2008/page_102.pdf-2,C/2008/page_102.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+C/2008/page_102.pdf-2,C/2008/page_102.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+C/2008/page_102.pdf-2,C/2008/page_102.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+C/2008/page_102.pdf-2,C/2008/page_102.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2015/page_117.pdf-2,AES/2015/page_117.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AES/2015/page_117.pdf-2,AES/2015/page_117.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AES/2015/page_117.pdf-2,AES/2015/page_117.pdf,direct,DIV,1,1,,0,0,value,1,0,
+AES/2015/page_117.pdf-2,AES/2015/page_117.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUB D C
+AES/2015/page_117.pdf-2,AES/2015/page_117.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUB D C
+AES/2015/page_117.pdf-2,AES/2015/page_117.pdf,specialist,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AES/2015/page_117.pdf-2,AES/2015/page_117.pdf,routed,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AMT/2005/page_85.pdf-1,AMT/2005/page_85.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AMT/2005/page_85.pdf-1,AMT/2005/page_85.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AMT/2005/page_85.pdf-1,AMT/2005/page_85.pdf,direct,SUB,1,1,,0,0,value,1,0,
+AMT/2005/page_85.pdf-1,AMT/2005/page_85.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+AMT/2005/page_85.pdf-1,AMT/2005/page_85.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+AMT/2005/page_85.pdf-1,AMT/2005/page_85.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AMT/2005/page_85.pdf-1,AMT/2005/page_85.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ABMD/2009/page_56.pdf-1,ABMD/2009/page_56.pdf,bm25_rule,SUM,0,1,1,0,0,retrieval,0,0,SUM A B
+ABMD/2009/page_56.pdf-1,ABMD/2009/page_56.pdf,rank_rule,SUM,0,1,1,0,0,retrieval,0,0,SUM A B
+ABMD/2009/page_56.pdf-1,ABMD/2009/page_56.pdf,direct,SUM,0,1,,0,0,retrieval,1,0,
+ABMD/2009/page_56.pdf-1,ABMD/2009/page_56.pdf,calculator,SUM,0,1,1,0,0,retrieval,1,0,SUM A B
+ABMD/2009/page_56.pdf-1,ABMD/2009/page_56.pdf,checked,SUM,0,1,1,0,0,retrieval,1,0,SUM A B
+ABMD/2009/page_56.pdf-1,ABMD/2009/page_56.pdf,specialist,SUM,0,1,0,0,0,retrieval,0,0,DIV A B
+ABMD/2009/page_56.pdf-1,ABMD/2009/page_56.pdf,routed,SUM,0,1,1,0,0,retrieval,1,0,SUM A B
+ZBH/2003/page_58.pdf-4,ZBH/2003/page_58.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ZBH/2003/page_58.pdf-4,ZBH/2003/page_58.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ZBH/2003/page_58.pdf-4,ZBH/2003/page_58.pdf,direct,SUB,1,1,,0,0,value,1,0,
+ZBH/2003/page_58.pdf-4,ZBH/2003/page_58.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+ZBH/2003/page_58.pdf-4,ZBH/2003/page_58.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+ZBH/2003/page_58.pdf-4,ZBH/2003/page_58.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ZBH/2003/page_58.pdf-4,ZBH/2003/page_58.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GIS/2012/page_64.pdf-1,GIS/2012/page_64.pdf,bm25_rule,MUL,1,1,0,0,0,operation,0,0,SUM A B
+GIS/2012/page_64.pdf-1,GIS/2012/page_64.pdf,rank_rule,MUL,1,1,0,0,0,operation,0,0,SUM A B
+GIS/2012/page_64.pdf-1,GIS/2012/page_64.pdf,direct,MUL,1,1,,0,0,value,1,0,
+GIS/2012/page_64.pdf-1,GIS/2012/page_64.pdf,calculator,MUL,1,1,0,0,0,operation,1,0,SUM A B
+GIS/2012/page_64.pdf-1,GIS/2012/page_64.pdf,checked,MUL,1,1,0,0,0,operation,1,0,SUM A B
+GIS/2012/page_64.pdf-1,GIS/2012/page_64.pdf,specialist,MUL,1,1,1,0,0,value,0,0,MUL A B
+GIS/2012/page_64.pdf-1,GIS/2012/page_64.pdf,routed,MUL,1,1,0,0,0,operation,1,0,SUM A B
+INTC/2013/page_29.pdf-3,INTC/2013/page_29.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+INTC/2013/page_29.pdf-3,INTC/2013/page_29.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+INTC/2013/page_29.pdf-3,INTC/2013/page_29.pdf,direct,DIV,1,1,,0,0,value,1,0,
+INTC/2013/page_29.pdf-3,INTC/2013/page_29.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUB B C
+INTC/2013/page_29.pdf-3,INTC/2013/page_29.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUB B C
+INTC/2013/page_29.pdf-3,INTC/2013/page_29.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+INTC/2013/page_29.pdf-3,INTC/2013/page_29.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+MRO/2004/page_36.pdf-2,MRO/2004/page_36.pdf,bm25_rule,SUM,1,1,1,1,1,correct,0,0,SUM A B
+MRO/2004/page_36.pdf-2,MRO/2004/page_36.pdf,rank_rule,SUM,1,1,1,1,1,correct,0,0,SUM A B
+MRO/2004/page_36.pdf-2,MRO/2004/page_36.pdf,direct,SUM,1,1,,0,0,value,1,0,
+MRO/2004/page_36.pdf-2,MRO/2004/page_36.pdf,calculator,SUM,1,1,1,1,1,correct,1,0,SUM A B
+MRO/2004/page_36.pdf-2,MRO/2004/page_36.pdf,checked,SUM,1,1,1,1,1,correct,1,0,SUM A B
+MRO/2004/page_36.pdf-2,MRO/2004/page_36.pdf,specialist,SUM,1,1,1,1,1,correct,0,0,SUM A B
+MRO/2004/page_36.pdf-2,MRO/2004/page_36.pdf,routed,SUM,1,1,1,1,1,correct,1,0,SUM A B
+IP/2005/page_35.pdf-1,IP/2005/page_35.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+IP/2005/page_35.pdf-1,IP/2005/page_35.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+IP/2005/page_35.pdf-1,IP/2005/page_35.pdf,direct,SUB,1,1,,0,0,value,1,0,
+IP/2005/page_35.pdf-1,IP/2005/page_35.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB D C
+IP/2005/page_35.pdf-1,IP/2005/page_35.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB D C
+IP/2005/page_35.pdf-1,IP/2005/page_35.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+IP/2005/page_35.pdf-1,IP/2005/page_35.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+LMT/2015/page_56.pdf-4,LMT/2015/page_56.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_56.pdf-4,LMT/2015/page_56.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_56.pdf-4,LMT/2015/page_56.pdf,direct,AVG,1,1,,0,0,value,1,0,
+LMT/2015/page_56.pdf-4,LMT/2015/page_56.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2015/page_56.pdf-4,LMT/2015/page_56.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2015/page_56.pdf-4,LMT/2015/page_56.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_56.pdf-4,LMT/2015/page_56.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+BLL/2010/page_28.pdf-3,BLL/2010/page_28.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,SUM A B
+BLL/2010/page_28.pdf-3,BLL/2010/page_28.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,SUM A B
+BLL/2010/page_28.pdf-3,BLL/2010/page_28.pdf,direct,SUB,1,1,,0,0,value,1,0,
+BLL/2010/page_28.pdf-3,BLL/2010/page_28.pdf,calculator,SUB,1,1,0,0,0,operation,1,0,SUM A B
+BLL/2010/page_28.pdf-3,BLL/2010/page_28.pdf,checked,SUB,1,1,0,0,0,operation,1,0,SUM A B
+BLL/2010/page_28.pdf-3,BLL/2010/page_28.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+BLL/2010/page_28.pdf-3,BLL/2010/page_28.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+IPG/2015/page_37.pdf-3,IPG/2015/page_37.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+IPG/2015/page_37.pdf-3,IPG/2015/page_37.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+IPG/2015/page_37.pdf-3,IPG/2015/page_37.pdf,direct,SUB,1,1,,0,0,value,1,0,
+IPG/2015/page_37.pdf-3,IPG/2015/page_37.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB B C
+IPG/2015/page_37.pdf-3,IPG/2015/page_37.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB B C
+IPG/2015/page_37.pdf-3,IPG/2015/page_37.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB B C
+IPG/2015/page_37.pdf-3,IPG/2015/page_37.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB B C
+AON/2009/page_46.pdf-2,AON/2009/page_46.pdf,bm25_rule,MIN,1,1,1,1,1,correct,0,0,MIN A B
+AON/2009/page_46.pdf-2,AON/2009/page_46.pdf,rank_rule,MIN,1,1,1,1,1,correct,0,0,MIN A B
+AON/2009/page_46.pdf-2,AON/2009/page_46.pdf,direct,MIN,1,1,,0,0,value,1,0,
+AON/2009/page_46.pdf-2,AON/2009/page_46.pdf,calculator,MIN,1,1,1,1,1,correct,1,0,MIN A B
+AON/2009/page_46.pdf-2,AON/2009/page_46.pdf,checked,MIN,1,1,1,1,1,correct,1,0,MIN A B
+AON/2009/page_46.pdf-2,AON/2009/page_46.pdf,specialist,MIN,1,1,1,1,1,correct,0,0,MIN A B
+AON/2009/page_46.pdf-2,AON/2009/page_46.pdf,routed,MIN,1,1,1,1,1,correct,1,0,MIN A B
+GS/2014/page_136.pdf-1,GS/2014/page_136.pdf,bm25_rule,MAX,1,1,0,0,0,operation,0,0,SUB A B
+GS/2014/page_136.pdf-1,GS/2014/page_136.pdf,rank_rule,MAX,1,1,0,0,0,operation,0,0,SUB A B
+GS/2014/page_136.pdf-1,GS/2014/page_136.pdf,direct,MAX,1,1,,1,1,correct,1,0,
+GS/2014/page_136.pdf-1,GS/2014/page_136.pdf,calculator,MAX,1,1,1,1,1,correct,1,0,MAX A B
+GS/2014/page_136.pdf-1,GS/2014/page_136.pdf,checked,MAX,1,1,1,1,1,correct,1,0,MAX A B
+GS/2014/page_136.pdf-1,GS/2014/page_136.pdf,specialist,MAX,1,1,1,1,1,correct,0,0,MAX A B
+GS/2014/page_136.pdf-1,GS/2014/page_136.pdf,routed,MAX,1,1,1,1,1,correct,0,0,MAX A B
+MRO/2007/page_149.pdf-1,MRO/2007/page_149.pdf,bm25_rule,AVG,1,1,0,0,0,operation,0,0,SUB A B
+MRO/2007/page_149.pdf-1,MRO/2007/page_149.pdf,rank_rule,AVG,1,1,0,0,0,operation,0,0,SUB A B
+MRO/2007/page_149.pdf-1,MRO/2007/page_149.pdf,direct,AVG,1,1,,0,0,value,1,0,
+MRO/2007/page_149.pdf-1,MRO/2007/page_149.pdf,calculator,AVG,1,1,0,0,0,operation,1,0,SUB A B
+MRO/2007/page_149.pdf-1,MRO/2007/page_149.pdf,checked,AVG,1,1,0,0,0,operation,1,0,SUB A B
+MRO/2007/page_149.pdf-1,MRO/2007/page_149.pdf,specialist,AVG,1,1,0,0,0,operation,0,0,DIV A B
+MRO/2007/page_149.pdf-1,MRO/2007/page_149.pdf,routed,AVG,1,1,0,0,0,operation,1,0,SUB A B
+HII/2017/page_104.pdf-3,HII/2017/page_104.pdf,bm25_rule,DIV,1,1,1,1,1,correct,0,0,DIV A B
+HII/2017/page_104.pdf-3,HII/2017/page_104.pdf,rank_rule,DIV,1,1,1,1,1,correct,0,0,DIV A B
+HII/2017/page_104.pdf-3,HII/2017/page_104.pdf,direct,DIV,1,1,,0,0,value,1,0,
+HII/2017/page_104.pdf-3,HII/2017/page_104.pdf,calculator,DIV,1,1,1,1,1,correct,1,0,DIV A B
+HII/2017/page_104.pdf-3,HII/2017/page_104.pdf,checked,DIV,1,1,1,1,1,correct,1,0,DIV A B
+HII/2017/page_104.pdf-3,HII/2017/page_104.pdf,specialist,DIV,1,1,1,1,1,correct,0,0,DIV A B
+HII/2017/page_104.pdf-3,HII/2017/page_104.pdf,routed,DIV,1,1,1,1,1,correct,0,0,DIV A B
+HOLX/2008/page_84.pdf-2,HOLX/2008/page_84.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUM A B
+HOLX/2008/page_84.pdf-2,HOLX/2008/page_84.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUM A B
+HOLX/2008/page_84.pdf-2,HOLX/2008/page_84.pdf,direct,DIV,1,1,,0,0,value,1,0,
+HOLX/2008/page_84.pdf-2,HOLX/2008/page_84.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUM A B
+HOLX/2008/page_84.pdf-2,HOLX/2008/page_84.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUM A B
+HOLX/2008/page_84.pdf-2,HOLX/2008/page_84.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+HOLX/2008/page_84.pdf-2,HOLX/2008/page_84.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+MRO/2015/page_18.pdf-3,MRO/2015/page_18.pdf,bm25_rule,SUM,1,1,1,1,1,correct,0,0,SUM A B
+MRO/2015/page_18.pdf-3,MRO/2015/page_18.pdf,rank_rule,SUM,1,1,1,1,1,correct,0,0,SUM A B
+MRO/2015/page_18.pdf-3,MRO/2015/page_18.pdf,direct,SUM,1,1,,0,0,value,1,0,
+MRO/2015/page_18.pdf-3,MRO/2015/page_18.pdf,calculator,SUM,1,1,1,1,1,correct,1,0,SUM A B
+MRO/2015/page_18.pdf-3,MRO/2015/page_18.pdf,checked,SUM,1,1,1,1,1,correct,1,0,SUM A B
+MRO/2015/page_18.pdf-3,MRO/2015/page_18.pdf,specialist,SUM,1,1,1,1,1,correct,0,0,SUM A B
+MRO/2015/page_18.pdf-3,MRO/2015/page_18.pdf,routed,SUM,1,1,1,1,1,correct,1,0,SUM A B
+HOLX/2010/page_124.pdf-1,HOLX/2010/page_124.pdf,bm25_rule,DIV,1,0,1,0,0,invalid,0,0,DIV A A
+HOLX/2010/page_124.pdf-1,HOLX/2010/page_124.pdf,rank_rule,DIV,1,0,1,0,0,invalid,0,0,DIV A A
+HOLX/2010/page_124.pdf-1,HOLX/2010/page_124.pdf,direct,DIV,1,1,,0,0,value,1,0,
+HOLX/2010/page_124.pdf-1,HOLX/2010/page_124.pdf,calculator,DIV,1,0,0,0,0,invalid,1,0,MUL A B
+HOLX/2010/page_124.pdf-1,HOLX/2010/page_124.pdf,checked,DIV,1,0,1,0,0,invalid,1,1,DIV A A
+HOLX/2010/page_124.pdf-1,HOLX/2010/page_124.pdf,specialist,DIV,1,0,1,0,0,invalid,0,0,DIV A A
+HOLX/2010/page_124.pdf-1,HOLX/2010/page_124.pdf,routed,DIV,1,0,1,0,0,invalid,0,0,DIV A A
+AES/2015/page_117.pdf-4,AES/2015/page_117.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AES/2015/page_117.pdf-4,AES/2015/page_117.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AES/2015/page_117.pdf-4,AES/2015/page_117.pdf,direct,DIV,1,1,,0,0,value,1,0,
+AES/2015/page_117.pdf-4,AES/2015/page_117.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUB D C
+AES/2015/page_117.pdf-4,AES/2015/page_117.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUB D C
+AES/2015/page_117.pdf-4,AES/2015/page_117.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+AES/2015/page_117.pdf-4,AES/2015/page_117.pdf,routed,DIV,1,1,0,0,0,operation,1,0,SUB D C
+C/2008/page_102.pdf-3,C/2008/page_102.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+C/2008/page_102.pdf-3,C/2008/page_102.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+C/2008/page_102.pdf-3,C/2008/page_102.pdf,direct,SUB,1,1,,1,1,correct,1,0,
+C/2008/page_102.pdf-3,C/2008/page_102.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+C/2008/page_102.pdf-3,C/2008/page_102.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+C/2008/page_102.pdf-3,C/2008/page_102.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+C/2008/page_102.pdf-3,C/2008/page_102.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GIS/2019/page_37.pdf-2,GIS/2019/page_37.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+GIS/2019/page_37.pdf-2,GIS/2019/page_37.pdf,rank_rule,DIV,0,1,1,0,0,retrieval,0,0,DIV A B
+GIS/2019/page_37.pdf-2,GIS/2019/page_37.pdf,direct,DIV,0,1,,0,0,retrieval,1,0,
+GIS/2019/page_37.pdf-2,GIS/2019/page_37.pdf,calculator,DIV,0,1,0,0,0,retrieval,1,0,SUM A B
+GIS/2019/page_37.pdf-2,GIS/2019/page_37.pdf,checked,DIV,0,1,0,0,0,retrieval,1,0,SUM A B
+GIS/2019/page_37.pdf-2,GIS/2019/page_37.pdf,specialist,DIV,0,1,1,0,0,retrieval,0,0,DIV A B
+GIS/2019/page_37.pdf-2,GIS/2019/page_37.pdf,routed,DIV,0,1,1,0,0,retrieval,0,0,DIV A B
+LMT/2017/page_80.pdf-2,LMT/2017/page_80.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+LMT/2017/page_80.pdf-2,LMT/2017/page_80.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+LMT/2017/page_80.pdf-2,LMT/2017/page_80.pdf,direct,SUB,1,1,,0,0,value,1,0,
+LMT/2017/page_80.pdf-2,LMT/2017/page_80.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+LMT/2017/page_80.pdf-2,LMT/2017/page_80.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+LMT/2017/page_80.pdf-2,LMT/2017/page_80.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2017/page_80.pdf-2,LMT/2017/page_80.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+BDX/2019/page_45.pdf-1,BDX/2019/page_45.pdf,bm25_rule,SUB,0,0,0,0,0,retrieval,0,0,
+BDX/2019/page_45.pdf-1,BDX/2019/page_45.pdf,rank_rule,SUB,0,1,0,0,0,retrieval,0,0,DIV A B
+BDX/2019/page_45.pdf-1,BDX/2019/page_45.pdf,direct,SUB,0,1,,0,0,retrieval,1,0,
+BDX/2019/page_45.pdf-1,BDX/2019/page_45.pdf,calculator,SUB,0,1,0,0,0,retrieval,1,0,DIV A B
+BDX/2019/page_45.pdf-1,BDX/2019/page_45.pdf,checked,SUB,0,1,0,0,0,retrieval,1,0,DIV A B
+BDX/2019/page_45.pdf-1,BDX/2019/page_45.pdf,specialist,SUB,0,1,0,0,0,retrieval,0,0,DIV A B
+BDX/2019/page_45.pdf-1,BDX/2019/page_45.pdf,routed,SUB,0,1,0,0,0,retrieval,0,0,DIV A B
+AWK/2013/page_132.pdf-4,AWK/2013/page_132.pdf,bm25_rule,ADD,1,1,0,0,0,operation,0,0,SUB A B
+AWK/2013/page_132.pdf-4,AWK/2013/page_132.pdf,rank_rule,ADD,1,1,0,0,0,operation,0,0,SUB A B
+AWK/2013/page_132.pdf-4,AWK/2013/page_132.pdf,direct,ADD,1,1,,0,0,value,1,0,
+AWK/2013/page_132.pdf-4,AWK/2013/page_132.pdf,calculator,ADD,1,1,0,0,0,operation,1,0,SUB A B
+AWK/2013/page_132.pdf-4,AWK/2013/page_132.pdf,checked,ADD,1,1,0,0,0,operation,1,0,SUB A B
+AWK/2013/page_132.pdf-4,AWK/2013/page_132.pdf,specialist,ADD,1,1,0,0,0,operation,0,0,DIV A B
+AWK/2013/page_132.pdf-4,AWK/2013/page_132.pdf,routed,ADD,1,1,0,0,0,operation,1,0,SUB A B
+DRE/2009/page_72.pdf-1,DRE/2009/page_72.pdf,bm25_rule,MUL,1,1,0,0,0,operation,0,0,SUB A B
+DRE/2009/page_72.pdf-1,DRE/2009/page_72.pdf,rank_rule,MUL,1,1,0,0,0,operation,0,0,SUB A B
+DRE/2009/page_72.pdf-1,DRE/2009/page_72.pdf,direct,MUL,1,1,,0,0,value,1,0,
+DRE/2009/page_72.pdf-1,DRE/2009/page_72.pdf,calculator,MUL,1,1,0,0,0,operation,1,0,SUM A B
+DRE/2009/page_72.pdf-1,DRE/2009/page_72.pdf,checked,MUL,1,1,0,0,0,operation,1,0,SUM A B
+DRE/2009/page_72.pdf-1,DRE/2009/page_72.pdf,specialist,MUL,1,1,1,1,1,correct,0,0,MUL A B
+DRE/2009/page_72.pdf-1,DRE/2009/page_72.pdf,routed,MUL,1,1,1,1,1,correct,0,0,MUL A B
+PNC/2011/page_87.pdf-4,PNC/2011/page_87.pdf,bm25_rule,ADD,0,1,0,0,0,retrieval,0,0,SUM A B
+PNC/2011/page_87.pdf-4,PNC/2011/page_87.pdf,rank_rule,ADD,0,1,0,0,0,retrieval,0,0,SUM A B
+PNC/2011/page_87.pdf-4,PNC/2011/page_87.pdf,direct,ADD,0,1,,0,0,retrieval,1,0,
+PNC/2011/page_87.pdf-4,PNC/2011/page_87.pdf,calculator,ADD,0,1,0,0,0,retrieval,1,0,SUM A B
+PNC/2011/page_87.pdf-4,PNC/2011/page_87.pdf,checked,ADD,0,1,0,0,0,retrieval,1,0,SUM A B
+PNC/2011/page_87.pdf-4,PNC/2011/page_87.pdf,specialist,ADD,0,1,1,0,0,retrieval,0,0,ADD A B
+PNC/2011/page_87.pdf-4,PNC/2011/page_87.pdf,routed,ADD,0,1,1,0,0,retrieval,0,0,ADD A B
+MRO/2008/page_69.pdf-1,MRO/2008/page_69.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A C
+MRO/2008/page_69.pdf-1,MRO/2008/page_69.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A C
+MRO/2008/page_69.pdf-1,MRO/2008/page_69.pdf,direct,SUB,1,1,,0,0,value,1,0,
+MRO/2008/page_69.pdf-1,MRO/2008/page_69.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A C
+MRO/2008/page_69.pdf-1,MRO/2008/page_69.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB A C
+MRO/2008/page_69.pdf-1,MRO/2008/page_69.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A C
+MRO/2008/page_69.pdf-1,MRO/2008/page_69.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A C
+AAPL/2003/page_24.pdf-2,AAPL/2003/page_24.pdf,bm25_rule,MAX,1,1,0,0,0,operation,0,0,DIV A B
+AAPL/2003/page_24.pdf-2,AAPL/2003/page_24.pdf,rank_rule,MAX,1,1,0,0,0,operation,0,0,DIV A B
+AAPL/2003/page_24.pdf-2,AAPL/2003/page_24.pdf,direct,MAX,1,1,,0,0,value,1,0,
+AAPL/2003/page_24.pdf-2,AAPL/2003/page_24.pdf,calculator,MAX,1,1,1,0,0,value,1,0,MAX A B
+AAPL/2003/page_24.pdf-2,AAPL/2003/page_24.pdf,checked,MAX,1,1,1,0,0,value,1,0,MAX A B
+AAPL/2003/page_24.pdf-2,AAPL/2003/page_24.pdf,specialist,MAX,1,1,1,0,0,value,0,0,MAX A B
+AAPL/2003/page_24.pdf-2,AAPL/2003/page_24.pdf,routed,MAX,1,1,1,0,0,value,0,0,MAX A B
+DISCA/2012/page_39.pdf-1,DISCA/2012/page_39.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A C
+DISCA/2012/page_39.pdf-1,DISCA/2012/page_39.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A C
+DISCA/2012/page_39.pdf-1,DISCA/2012/page_39.pdf,direct,SUB,1,1,,0,0,value,1,0,
+DISCA/2012/page_39.pdf-1,DISCA/2012/page_39.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A C
+DISCA/2012/page_39.pdf-1,DISCA/2012/page_39.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB A C
+DISCA/2012/page_39.pdf-1,DISCA/2012/page_39.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A C
+DISCA/2012/page_39.pdf-1,DISCA/2012/page_39.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A C
+SNA/2012/page_33.pdf-3,SNA/2012/page_33.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+SNA/2012/page_33.pdf-3,SNA/2012/page_33.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+SNA/2012/page_33.pdf-3,SNA/2012/page_33.pdf,direct,DIV,1,1,,0,0,value,1,0,
+SNA/2012/page_33.pdf-3,SNA/2012/page_33.pdf,calculator,DIV,1,1,1,0,0,value,1,0,DIV A B
+SNA/2012/page_33.pdf-3,SNA/2012/page_33.pdf,checked,DIV,1,1,1,0,0,value,1,0,DIV A B
+SNA/2012/page_33.pdf-3,SNA/2012/page_33.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+SNA/2012/page_33.pdf-3,SNA/2012/page_33.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+MRO/2009/page_139.pdf-2,MRO/2009/page_139.pdf,bm25_rule,MAX,1,1,1,1,1,correct,0,0,MAX A B
+MRO/2009/page_139.pdf-2,MRO/2009/page_139.pdf,rank_rule,MAX,1,1,1,1,1,correct,0,0,MAX A B
+MRO/2009/page_139.pdf-2,MRO/2009/page_139.pdf,direct,MAX,1,1,,0,0,value,1,0,
+MRO/2009/page_139.pdf-2,MRO/2009/page_139.pdf,calculator,MAX,1,1,1,1,1,correct,1,0,MAX A B
+MRO/2009/page_139.pdf-2,MRO/2009/page_139.pdf,checked,MAX,1,1,1,1,1,correct,1,0,MAX A B
+MRO/2009/page_139.pdf-2,MRO/2009/page_139.pdf,specialist,MAX,1,1,1,1,1,correct,0,0,MAX A B
+MRO/2009/page_139.pdf-2,MRO/2009/page_139.pdf,routed,MAX,1,1,1,1,1,correct,1,0,MAX A B
+STZ/2006/page_68.pdf-1,STZ/2006/page_68.pdf,bm25_rule,DIV,1,0,1,0,0,invalid,0,0,DIV A A
+STZ/2006/page_68.pdf-1,STZ/2006/page_68.pdf,rank_rule,DIV,1,0,1,0,0,invalid,0,0,DIV A A
+STZ/2006/page_68.pdf-1,STZ/2006/page_68.pdf,direct,DIV,1,1,,0,0,value,1,0,
+STZ/2006/page_68.pdf-1,STZ/2006/page_68.pdf,calculator,DIV,1,0,1,0,0,invalid,1,0,DIV A B
+STZ/2006/page_68.pdf-1,STZ/2006/page_68.pdf,checked,DIV,1,0,1,0,0,invalid,1,1,DIV A A
+STZ/2006/page_68.pdf-1,STZ/2006/page_68.pdf,specialist,DIV,1,0,1,0,0,invalid,0,0,DIV A A
+STZ/2006/page_68.pdf-1,STZ/2006/page_68.pdf,routed,DIV,1,0,1,0,0,invalid,0,0,DIV A A
+AES/2015/page_117.pdf-1,AES/2015/page_117.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AES/2015/page_117.pdf-1,AES/2015/page_117.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AES/2015/page_117.pdf-1,AES/2015/page_117.pdf,direct,DIV,1,1,,0,0,value,1,0,
+AES/2015/page_117.pdf-1,AES/2015/page_117.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUB D C
+AES/2015/page_117.pdf-1,AES/2015/page_117.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUB D C
+AES/2015/page_117.pdf-1,AES/2015/page_117.pdf,specialist,DIV,1,1,0,0,0,operation,0,0,SUB A B
+AES/2015/page_117.pdf-1,AES/2015/page_117.pdf,routed,DIV,1,1,0,0,0,operation,0,0,SUB A B
+LMT/2005/page_40.pdf-2,LMT/2005/page_40.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2005/page_40.pdf-2,LMT/2005/page_40.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2005/page_40.pdf-2,LMT/2005/page_40.pdf,direct,DIV,1,1,,0,0,value,1,0,
+LMT/2005/page_40.pdf-2,LMT/2005/page_40.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUM A B
+LMT/2005/page_40.pdf-2,LMT/2005/page_40.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUM A B
+LMT/2005/page_40.pdf-2,LMT/2005/page_40.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2005/page_40.pdf-2,LMT/2005/page_40.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+FIS/2007/page_94.pdf-2,FIS/2007/page_94.pdf,bm25_rule,DIV,0,1,0,0,0,retrieval,0,0,MIN A A
+FIS/2007/page_94.pdf-2,FIS/2007/page_94.pdf,rank_rule,DIV,0,1,0,0,0,retrieval,0,0,MIN A A
+FIS/2007/page_94.pdf-2,FIS/2007/page_94.pdf,direct,DIV,0,1,,0,0,retrieval,1,0,
+FIS/2007/page_94.pdf-2,FIS/2007/page_94.pdf,calculator,DIV,0,0,1,0,0,retrieval,1,0,DIV A B
+FIS/2007/page_94.pdf-2,FIS/2007/page_94.pdf,checked,DIV,0,1,0,0,0,retrieval,1,1,MIN A A
+FIS/2007/page_94.pdf-2,FIS/2007/page_94.pdf,specialist,DIV,0,1,0,0,0,retrieval,0,0,MIN A A
+FIS/2007/page_94.pdf-2,FIS/2007/page_94.pdf,routed,DIV,0,1,0,0,0,retrieval,0,0,MIN A A
+MS/2014/page_267.pdf-1,MS/2014/page_267.pdf,bm25_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+MS/2014/page_267.pdf-1,MS/2014/page_267.pdf,rank_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+MS/2014/page_267.pdf-1,MS/2014/page_267.pdf,direct,SUB,0,1,,0,0,retrieval,1,0,
+MS/2014/page_267.pdf-1,MS/2014/page_267.pdf,calculator,SUB,0,1,1,0,0,retrieval,1,0,SUB A B
+MS/2014/page_267.pdf-1,MS/2014/page_267.pdf,checked,SUB,0,1,1,0,0,retrieval,1,0,SUB A B
+MS/2014/page_267.pdf-1,MS/2014/page_267.pdf,specialist,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+MS/2014/page_267.pdf-1,MS/2014/page_267.pdf,routed,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+MRO/2008/page_69.pdf-4,MRO/2008/page_69.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+MRO/2008/page_69.pdf-4,MRO/2008/page_69.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+MRO/2008/page_69.pdf-4,MRO/2008/page_69.pdf,direct,SUB,1,1,,0,0,value,1,0,
+MRO/2008/page_69.pdf-4,MRO/2008/page_69.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A B
+MRO/2008/page_69.pdf-4,MRO/2008/page_69.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB A B
+MRO/2008/page_69.pdf-4,MRO/2008/page_69.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+MRO/2008/page_69.pdf-4,MRO/2008/page_69.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+HOLX/2008/page_142.pdf-2,HOLX/2008/page_142.pdf,bm25_rule,DIV,1,0,0,0,0,invalid,0,0,SUB A A
+HOLX/2008/page_142.pdf-2,HOLX/2008/page_142.pdf,rank_rule,DIV,1,0,0,0,0,invalid,0,0,SUB A A
+HOLX/2008/page_142.pdf-2,HOLX/2008/page_142.pdf,direct,DIV,1,1,,0,0,value,1,0,
+HOLX/2008/page_142.pdf-2,HOLX/2008/page_142.pdf,calculator,DIV,1,0,1,0,0,invalid,1,0,DIV A B
+HOLX/2008/page_142.pdf-2,HOLX/2008/page_142.pdf,checked,DIV,1,0,0,0,0,invalid,1,1,SUB A A
+HOLX/2008/page_142.pdf-2,HOLX/2008/page_142.pdf,specialist,DIV,1,0,0,0,0,invalid,0,0,SUB A A
+HOLX/2008/page_142.pdf-2,HOLX/2008/page_142.pdf,routed,DIV,1,0,0,0,0,invalid,0,0,SUB A A
+MRO/2007/page_134.pdf-3,MRO/2007/page_134.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+MRO/2007/page_134.pdf-3,MRO/2007/page_134.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+MRO/2007/page_134.pdf-3,MRO/2007/page_134.pdf,direct,AVG,1,1,,0,0,value,1,0,
+MRO/2007/page_134.pdf-3,MRO/2007/page_134.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+MRO/2007/page_134.pdf-3,MRO/2007/page_134.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+MRO/2007/page_134.pdf-3,MRO/2007/page_134.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+MRO/2007/page_134.pdf-3,MRO/2007/page_134.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+IP/2005/page_35.pdf-2,IP/2005/page_35.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+IP/2005/page_35.pdf-2,IP/2005/page_35.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+IP/2005/page_35.pdf-2,IP/2005/page_35.pdf,direct,SUB,1,1,,0,0,value,1,0,
+IP/2005/page_35.pdf-2,IP/2005/page_35.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB D C
+IP/2005/page_35.pdf-2,IP/2005/page_35.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB D C
+IP/2005/page_35.pdf-2,IP/2005/page_35.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+IP/2005/page_35.pdf-2,IP/2005/page_35.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+VTR/2007/page_47.pdf-4,VTR/2007/page_47.pdf,bm25_rule,MUL,1,1,0,0,0,operation,0,0,SUB A B
+VTR/2007/page_47.pdf-4,VTR/2007/page_47.pdf,rank_rule,MUL,1,1,0,0,0,operation,0,0,SUB A B
+VTR/2007/page_47.pdf-4,VTR/2007/page_47.pdf,direct,MUL,1,1,,0,0,value,1,0,
+VTR/2007/page_47.pdf-4,VTR/2007/page_47.pdf,calculator,MUL,1,1,0,0,0,operation,1,0,SUB A B
+VTR/2007/page_47.pdf-4,VTR/2007/page_47.pdf,checked,MUL,1,1,0,0,0,operation,1,0,SUB A B
+VTR/2007/page_47.pdf-4,VTR/2007/page_47.pdf,specialist,MUL,1,1,0,0,0,operation,0,0,DIV A B
+VTR/2007/page_47.pdf-4,VTR/2007/page_47.pdf,routed,MUL,1,1,0,0,0,operation,1,0,SUB A B
+CNP/2010/page_31.pdf-2,CNP/2010/page_31.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+CNP/2010/page_31.pdf-2,CNP/2010/page_31.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+CNP/2010/page_31.pdf-2,CNP/2010/page_31.pdf,direct,DIV,1,1,,0,0,value,1,0,
+CNP/2010/page_31.pdf-2,CNP/2010/page_31.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,MUL A B
+CNP/2010/page_31.pdf-2,CNP/2010/page_31.pdf,checked,DIV,1,1,0,0,0,operation,1,0,MUL A B
+CNP/2010/page_31.pdf-2,CNP/2010/page_31.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+CNP/2010/page_31.pdf-2,CNP/2010/page_31.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2015/page_99.pdf-3,LMT/2015/page_99.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2015/page_99.pdf-3,LMT/2015/page_99.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2015/page_99.pdf-3,LMT/2015/page_99.pdf,direct,SUB,1,1,,0,0,value,1,0,
+LMT/2015/page_99.pdf-3,LMT/2015/page_99.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+LMT/2015/page_99.pdf-3,LMT/2015/page_99.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+LMT/2015/page_99.pdf-3,LMT/2015/page_99.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2015/page_99.pdf-3,LMT/2015/page_99.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ZBH/2003/page_40.pdf-2,ZBH/2003/page_40.pdf,bm25_rule,SUB,0,0,0,0,0,retrieval,0,0,
+ZBH/2003/page_40.pdf-2,ZBH/2003/page_40.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+ZBH/2003/page_40.pdf-2,ZBH/2003/page_40.pdf,direct,SUB,1,1,,0,0,value,1,0,
+ZBH/2003/page_40.pdf-2,ZBH/2003/page_40.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB B C
+ZBH/2003/page_40.pdf-2,ZBH/2003/page_40.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB A C
+ZBH/2003/page_40.pdf-2,ZBH/2003/page_40.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A C
+ZBH/2003/page_40.pdf-2,ZBH/2003/page_40.pdf,routed,SUB,1,1,1,1,1,correct,1,0,SUB A C
+APD/2016/page_39.pdf-2,APD/2016/page_39.pdf,bm25_rule,MIN,1,1,1,1,1,correct,0,0,MIN A B
+APD/2016/page_39.pdf-2,APD/2016/page_39.pdf,rank_rule,MIN,1,1,1,1,1,correct,0,0,MIN A B
+APD/2016/page_39.pdf-2,APD/2016/page_39.pdf,direct,MIN,1,1,,0,0,value,1,0,
+APD/2016/page_39.pdf-2,APD/2016/page_39.pdf,calculator,MIN,1,1,1,1,1,correct,1,0,MIN A B
+APD/2016/page_39.pdf-2,APD/2016/page_39.pdf,checked,MIN,1,1,1,1,1,correct,1,0,MIN A B
+APD/2016/page_39.pdf-2,APD/2016/page_39.pdf,specialist,MIN,1,1,1,1,1,correct,0,0,MIN A B
+APD/2016/page_39.pdf-2,APD/2016/page_39.pdf,routed,MIN,1,1,1,1,1,correct,1,0,MIN A B
+IP/2005/page_19.pdf-2,IP/2005/page_19.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+IP/2005/page_19.pdf-2,IP/2005/page_19.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+IP/2005/page_19.pdf-2,IP/2005/page_19.pdf,direct,SUB,1,1,,0,0,value,1,0,
+IP/2005/page_19.pdf-2,IP/2005/page_19.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB B C
+IP/2005/page_19.pdf-2,IP/2005/page_19.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB B C
+IP/2005/page_19.pdf-2,IP/2005/page_19.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB B C
+IP/2005/page_19.pdf-2,IP/2005/page_19.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB B C
+LMT/2005/page_40.pdf-1,LMT/2005/page_40.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2005/page_40.pdf-1,LMT/2005/page_40.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2005/page_40.pdf-1,LMT/2005/page_40.pdf,direct,DIV,1,1,,0,0,value,1,0,
+LMT/2005/page_40.pdf-1,LMT/2005/page_40.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUM A B
+LMT/2005/page_40.pdf-1,LMT/2005/page_40.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUM A B
+LMT/2005/page_40.pdf-1,LMT/2005/page_40.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2005/page_40.pdf-1,LMT/2005/page_40.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+UNP/2011/page_21.pdf-1,UNP/2011/page_21.pdf,bm25_rule,MUL,0,0,0,0,0,retrieval,0,0,
+UNP/2011/page_21.pdf-1,UNP/2011/page_21.pdf,rank_rule,MUL,1,1,0,0,0,operation,0,0,SUB A B
+UNP/2011/page_21.pdf-1,UNP/2011/page_21.pdf,direct,MUL,1,1,,0,0,value,1,0,
+UNP/2011/page_21.pdf-1,UNP/2011/page_21.pdf,calculator,MUL,1,1,0,0,0,operation,1,0,MAX A B
+UNP/2011/page_21.pdf-1,UNP/2011/page_21.pdf,checked,MUL,1,1,0,0,0,operation,1,0,MAX A B
+UNP/2011/page_21.pdf-1,UNP/2011/page_21.pdf,specialist,MUL,1,1,1,1,1,correct,0,0,MUL A B
+UNP/2011/page_21.pdf-1,UNP/2011/page_21.pdf,routed,MUL,1,1,0,0,0,operation,1,0,MAX A B
+APD/2019/page_48.pdf-1,APD/2019/page_48.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+APD/2019/page_48.pdf-1,APD/2019/page_48.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+APD/2019/page_48.pdf-1,APD/2019/page_48.pdf,direct,AVG,1,1,,0,0,value,1,0,
+APD/2019/page_48.pdf-1,APD/2019/page_48.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+APD/2019/page_48.pdf-1,APD/2019/page_48.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+APD/2019/page_48.pdf-1,APD/2019/page_48.pdf,specialist,AVG,1,1,0,0,0,operation,0,0,SUB A B
+APD/2019/page_48.pdf-1,APD/2019/page_48.pdf,routed,AVG,1,1,1,1,1,correct,1,0,AVG A B
+HII/2017/page_124.pdf-4,HII/2017/page_124.pdf,bm25_rule,ADD,0,1,0,1,0,retrieval,0,0,SUM A B
+HII/2017/page_124.pdf-4,HII/2017/page_124.pdf,rank_rule,ADD,0,1,0,1,0,retrieval,0,0,SUM A B
+HII/2017/page_124.pdf-4,HII/2017/page_124.pdf,direct,ADD,0,1,,0,0,retrieval,1,0,
+HII/2017/page_124.pdf-4,HII/2017/page_124.pdf,calculator,ADD,0,1,0,1,0,retrieval,1,0,SUM A B
+HII/2017/page_124.pdf-4,HII/2017/page_124.pdf,checked,ADD,0,1,0,1,0,retrieval,1,0,SUM A B
+HII/2017/page_124.pdf-4,HII/2017/page_124.pdf,specialist,ADD,0,1,1,0,0,retrieval,0,0,ADD A B
+HII/2017/page_124.pdf-4,HII/2017/page_124.pdf,routed,ADD,0,1,1,0,0,retrieval,0,0,ADD A B
+HOLX/2012/page_113.pdf-1,HOLX/2012/page_113.pdf,bm25_rule,DIV,1,0,0,0,0,invalid,0,0,SUB A A
+HOLX/2012/page_113.pdf-1,HOLX/2012/page_113.pdf,rank_rule,DIV,1,0,0,0,0,invalid,0,0,SUB A A
+HOLX/2012/page_113.pdf-1,HOLX/2012/page_113.pdf,direct,DIV,1,1,,0,0,value,1,0,
+HOLX/2012/page_113.pdf-1,HOLX/2012/page_113.pdf,calculator,DIV,1,0,0,0,0,invalid,1,0,MUL A B
+HOLX/2012/page_113.pdf-1,HOLX/2012/page_113.pdf,checked,DIV,1,0,0,0,0,invalid,1,1,SUB A A
+HOLX/2012/page_113.pdf-1,HOLX/2012/page_113.pdf,specialist,DIV,1,0,0,0,0,invalid,0,0,SUB A A
+HOLX/2012/page_113.pdf-1,HOLX/2012/page_113.pdf,routed,DIV,1,0,0,0,0,invalid,0,0,SUB A A
+HUM/2017/page_133.pdf-3,HUM/2017/page_133.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+HUM/2017/page_133.pdf-3,HUM/2017/page_133.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+HUM/2017/page_133.pdf-3,HUM/2017/page_133.pdf,direct,DIV,1,1,,0,0,value,1,0,
+HUM/2017/page_133.pdf-3,HUM/2017/page_133.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,MUL A B
+HUM/2017/page_133.pdf-3,HUM/2017/page_133.pdf,checked,DIV,1,1,0,0,0,operation,1,0,MUL A B
+HUM/2017/page_133.pdf-3,HUM/2017/page_133.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+HUM/2017/page_133.pdf-3,HUM/2017/page_133.pdf,routed,DIV,1,1,0,0,0,operation,1,0,MUL A B
+IPG/2008/page_93.pdf-1,IPG/2008/page_93.pdf,bm25_rule,DIV,0,1,0,0,0,retrieval,0,0,SUM A B
+IPG/2008/page_93.pdf-1,IPG/2008/page_93.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUM A B
+IPG/2008/page_93.pdf-1,IPG/2008/page_93.pdf,direct,DIV,1,1,,0,0,value,1,0,
+IPG/2008/page_93.pdf-1,IPG/2008/page_93.pdf,calculator,DIV,1,1,1,0,0,value,1,0,DIV A E
+IPG/2008/page_93.pdf-1,IPG/2008/page_93.pdf,checked,DIV,1,1,1,0,0,value,1,0,DIV A E
+IPG/2008/page_93.pdf-1,IPG/2008/page_93.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+IPG/2008/page_93.pdf-1,IPG/2008/page_93.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+PNC/2013/page_62.pdf-1,PNC/2013/page_62.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PNC/2013/page_62.pdf-1,PNC/2013/page_62.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PNC/2013/page_62.pdf-1,PNC/2013/page_62.pdf,direct,SUB,1,1,,1,1,correct,1,0,
+PNC/2013/page_62.pdf-1,PNC/2013/page_62.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PNC/2013/page_62.pdf-1,PNC/2013/page_62.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PNC/2013/page_62.pdf-1,PNC/2013/page_62.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PNC/2013/page_62.pdf-1,PNC/2013/page_62.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CB/2010/page_200.pdf-1,CB/2010/page_200.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CB/2010/page_200.pdf-1,CB/2010/page_200.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CB/2010/page_200.pdf-1,CB/2010/page_200.pdf,direct,SUB,1,1,,0,0,value,1,0,
+CB/2010/page_200.pdf-1,CB/2010/page_200.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB D C
+CB/2010/page_200.pdf-1,CB/2010/page_200.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB D C
+CB/2010/page_200.pdf-1,CB/2010/page_200.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CB/2010/page_200.pdf-1,CB/2010/page_200.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+MAS/2018/page_35.pdf-1,MAS/2018/page_35.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+MAS/2018/page_35.pdf-1,MAS/2018/page_35.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+MAS/2018/page_35.pdf-1,MAS/2018/page_35.pdf,direct,SUB,1,1,,0,0,value,1,0,
+MAS/2018/page_35.pdf-1,MAS/2018/page_35.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB B C
+MAS/2018/page_35.pdf-1,MAS/2018/page_35.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB B C
+MAS/2018/page_35.pdf-1,MAS/2018/page_35.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB B C
+MAS/2018/page_35.pdf-1,MAS/2018/page_35.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB B C
+VNO/2012/page_84.pdf-2,VNO/2012/page_84.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+VNO/2012/page_84.pdf-2,VNO/2012/page_84.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+VNO/2012/page_84.pdf-2,VNO/2012/page_84.pdf,direct,SUB,1,1,,0,0,value,1,0,
+VNO/2012/page_84.pdf-2,VNO/2012/page_84.pdf,calculator,SUB,1,1,0,0,0,operation,1,0,SUM A B
+VNO/2012/page_84.pdf-2,VNO/2012/page_84.pdf,checked,SUB,1,1,0,0,0,operation,1,0,SUM A B
+VNO/2012/page_84.pdf-2,VNO/2012/page_84.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+VNO/2012/page_84.pdf-2,VNO/2012/page_84.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+VTR/2007/page_47.pdf-3,VTR/2007/page_47.pdf,bm25_rule,MUL,0,1,0,0,0,retrieval,0,0,AVG A B
+VTR/2007/page_47.pdf-3,VTR/2007/page_47.pdf,rank_rule,MUL,0,1,0,0,0,retrieval,0,0,AVG A B
+VTR/2007/page_47.pdf-3,VTR/2007/page_47.pdf,direct,MUL,0,1,,0,0,retrieval,1,0,
+VTR/2007/page_47.pdf-3,VTR/2007/page_47.pdf,calculator,MUL,0,1,0,0,0,retrieval,1,0,SUB B A
+VTR/2007/page_47.pdf-3,VTR/2007/page_47.pdf,checked,MUL,0,1,0,0,0,retrieval,1,0,SUB B A
+VTR/2007/page_47.pdf-3,VTR/2007/page_47.pdf,specialist,MUL,0,1,0,0,0,retrieval,0,0,DIV A B
+VTR/2007/page_47.pdf-3,VTR/2007/page_47.pdf,routed,MUL,0,1,0,0,0,retrieval,1,0,SUB B A
+RCL/2014/page_17.pdf-2,RCL/2014/page_17.pdf,bm25_rule,DIV,0,0,0,0,0,retrieval,0,0,
+RCL/2014/page_17.pdf-2,RCL/2014/page_17.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+RCL/2014/page_17.pdf-2,RCL/2014/page_17.pdf,direct,DIV,1,1,,0,0,value,1,0,
+RCL/2014/page_17.pdf-2,RCL/2014/page_17.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUB C D
+RCL/2014/page_17.pdf-2,RCL/2014/page_17.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUB C D
+RCL/2014/page_17.pdf-2,RCL/2014/page_17.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+RCL/2014/page_17.pdf-2,RCL/2014/page_17.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2015/page_56.pdf-2,LMT/2015/page_56.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_56.pdf-2,LMT/2015/page_56.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_56.pdf-2,LMT/2015/page_56.pdf,direct,AVG,1,1,,0,0,value,1,0,
+LMT/2015/page_56.pdf-2,LMT/2015/page_56.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2015/page_56.pdf-2,LMT/2015/page_56.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2015/page_56.pdf-2,LMT/2015/page_56.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_56.pdf-2,LMT/2015/page_56.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+PM/2015/page_127.pdf-3,PM/2015/page_127.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+PM/2015/page_127.pdf-3,PM/2015/page_127.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+PM/2015/page_127.pdf-3,PM/2015/page_127.pdf,direct,AVG,1,1,,0,0,value,1,0,
+PM/2015/page_127.pdf-3,PM/2015/page_127.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+PM/2015/page_127.pdf-3,PM/2015/page_127.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+PM/2015/page_127.pdf-3,PM/2015/page_127.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+PM/2015/page_127.pdf-3,PM/2015/page_127.pdf,routed,AVG,1,1,1,1,1,correct,1,0,AVG A B
+AES/2002/page_46.pdf-3,AES/2002/page_46.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2002/page_46.pdf-3,AES/2002/page_46.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2002/page_46.pdf-3,AES/2002/page_46.pdf,direct,SUB,1,1,,0,0,value,1,0,
+AES/2002/page_46.pdf-3,AES/2002/page_46.pdf,calculator,SUB,1,0,1,0,0,invalid,1,0,SUB A C
+AES/2002/page_46.pdf-3,AES/2002/page_46.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB A B
+AES/2002/page_46.pdf-3,AES/2002/page_46.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2002/page_46.pdf-3,AES/2002/page_46.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+APD/2016/page_39.pdf-1,APD/2016/page_39.pdf,bm25_rule,MAX,1,1,1,1,1,correct,0,0,MAX A B
+APD/2016/page_39.pdf-1,APD/2016/page_39.pdf,rank_rule,MAX,1,1,1,1,1,correct,0,0,MAX A B
+APD/2016/page_39.pdf-1,APD/2016/page_39.pdf,direct,MAX,1,1,,1,1,correct,1,0,
+APD/2016/page_39.pdf-1,APD/2016/page_39.pdf,calculator,MAX,1,1,1,1,1,correct,1,0,MAX A B
+APD/2016/page_39.pdf-1,APD/2016/page_39.pdf,checked,MAX,1,1,1,1,1,correct,1,0,MAX A B
+APD/2016/page_39.pdf-1,APD/2016/page_39.pdf,specialist,MAX,1,1,1,1,1,correct,0,0,MAX A B
+APD/2016/page_39.pdf-1,APD/2016/page_39.pdf,routed,MAX,1,1,1,1,1,correct,1,0,MAX A B
+LMT/2015/page_54.pdf-1,LMT/2015/page_54.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_54.pdf-1,LMT/2015/page_54.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_54.pdf-1,LMT/2015/page_54.pdf,direct,AVG,1,1,,0,0,value,1,0,
+LMT/2015/page_54.pdf-1,LMT/2015/page_54.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2015/page_54.pdf-1,LMT/2015/page_54.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2015/page_54.pdf-1,LMT/2015/page_54.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2015/page_54.pdf-1,LMT/2015/page_54.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+MRO/2008/page_69.pdf-2,MRO/2008/page_69.pdf,bm25_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A C
+MRO/2008/page_69.pdf-2,MRO/2008/page_69.pdf,rank_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A C
+MRO/2008/page_69.pdf-2,MRO/2008/page_69.pdf,direct,SUB,0,1,,0,0,retrieval,1,0,
+MRO/2008/page_69.pdf-2,MRO/2008/page_69.pdf,calculator,SUB,0,1,1,0,0,retrieval,1,0,SUB A C
+MRO/2008/page_69.pdf-2,MRO/2008/page_69.pdf,checked,SUB,0,1,1,0,0,retrieval,1,0,SUB A C
+MRO/2008/page_69.pdf-2,MRO/2008/page_69.pdf,specialist,SUB,0,1,1,0,0,retrieval,0,0,SUB A C
+MRO/2008/page_69.pdf-2,MRO/2008/page_69.pdf,routed,SUB,0,1,1,0,0,retrieval,0,0,SUB A C
+LMT/2013/page_74.pdf-3,LMT/2013/page_74.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+LMT/2013/page_74.pdf-3,LMT/2013/page_74.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+LMT/2013/page_74.pdf-3,LMT/2013/page_74.pdf,direct,SUB,1,1,,0,0,value,1,0,
+LMT/2013/page_74.pdf-3,LMT/2013/page_74.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A C
+LMT/2013/page_74.pdf-3,LMT/2013/page_74.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB B C
+LMT/2013/page_74.pdf-3,LMT/2013/page_74.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB B C
+LMT/2013/page_74.pdf-3,LMT/2013/page_74.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB B C
+AES/2016/page_185.pdf-2,AES/2016/page_185.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2016/page_185.pdf-2,AES/2016/page_185.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2016/page_185.pdf-2,AES/2016/page_185.pdf,direct,SUB,1,1,,0,0,value,1,0,
+AES/2016/page_185.pdf-2,AES/2016/page_185.pdf,calculator,SUB,1,1,0,0,0,operation,1,0,ADD A B
+AES/2016/page_185.pdf-2,AES/2016/page_185.pdf,checked,SUB,1,1,0,0,0,operation,1,0,ADD A B
+AES/2016/page_185.pdf-2,AES/2016/page_185.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AES/2016/page_185.pdf-2,AES/2016/page_185.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2016/page_48.pdf-4,LMT/2016/page_48.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2016/page_48.pdf-4,LMT/2016/page_48.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2016/page_48.pdf-4,LMT/2016/page_48.pdf,direct,AVG,1,1,,0,0,value,1,0,
+LMT/2016/page_48.pdf-4,LMT/2016/page_48.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2016/page_48.pdf-4,LMT/2016/page_48.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2016/page_48.pdf-4,LMT/2016/page_48.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2016/page_48.pdf-4,LMT/2016/page_48.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+GS/2014/page_136.pdf-2,GS/2014/page_136.pdf,bm25_rule,MIN,1,1,1,1,1,correct,0,0,MIN A B
+GS/2014/page_136.pdf-2,GS/2014/page_136.pdf,rank_rule,MIN,1,1,1,1,1,correct,0,0,MIN A B
+GS/2014/page_136.pdf-2,GS/2014/page_136.pdf,direct,MIN,1,1,,1,1,correct,1,0,
+GS/2014/page_136.pdf-2,GS/2014/page_136.pdf,calculator,MIN,1,1,1,1,1,correct,1,0,MIN A B
+GS/2014/page_136.pdf-2,GS/2014/page_136.pdf,checked,MIN,1,1,1,1,1,correct,1,0,MIN A B
+GS/2014/page_136.pdf-2,GS/2014/page_136.pdf,specialist,MIN,1,1,1,1,1,correct,0,0,MIN A B
+GS/2014/page_136.pdf-2,GS/2014/page_136.pdf,routed,MIN,1,1,1,1,1,correct,1,0,MIN A B
+C/2008/page_211.pdf-1,C/2008/page_211.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+C/2008/page_211.pdf-1,C/2008/page_211.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+C/2008/page_211.pdf-1,C/2008/page_211.pdf,direct,SUB,1,1,,0,0,value,1,0,
+C/2008/page_211.pdf-1,C/2008/page_211.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB C A
+C/2008/page_211.pdf-1,C/2008/page_211.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB C A
+C/2008/page_211.pdf-1,C/2008/page_211.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+C/2008/page_211.pdf-1,C/2008/page_211.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+ABMD/2007/page_52.pdf-2,ABMD/2007/page_52.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUM A B
+ABMD/2007/page_52.pdf-2,ABMD/2007/page_52.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUM A B
+ABMD/2007/page_52.pdf-2,ABMD/2007/page_52.pdf,direct,DIV,1,1,,0,0,value,1,0,
+ABMD/2007/page_52.pdf-2,ABMD/2007/page_52.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUM A B
+ABMD/2007/page_52.pdf-2,ABMD/2007/page_52.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUM A B
+ABMD/2007/page_52.pdf-2,ABMD/2007/page_52.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+ABMD/2007/page_52.pdf-2,ABMD/2007/page_52.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+ADI/2011/page_81.pdf-2,ADI/2011/page_81.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ADI/2011/page_81.pdf-2,ADI/2011/page_81.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ADI/2011/page_81.pdf-2,ADI/2011/page_81.pdf,direct,SUB,1,1,,0,0,value,1,0,
+ADI/2011/page_81.pdf-2,ADI/2011/page_81.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+ADI/2011/page_81.pdf-2,ADI/2011/page_81.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+ADI/2011/page_81.pdf-2,ADI/2011/page_81.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ADI/2011/page_81.pdf-2,ADI/2011/page_81.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2016/page_70.pdf-1,GS/2016/page_70.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2016/page_70.pdf-1,GS/2016/page_70.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2016/page_70.pdf-1,GS/2016/page_70.pdf,direct,SUB,1,1,,0,0,value,1,0,
+GS/2016/page_70.pdf-1,GS/2016/page_70.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+GS/2016/page_70.pdf-1,GS/2016/page_70.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+GS/2016/page_70.pdf-1,GS/2016/page_70.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2016/page_70.pdf-1,GS/2016/page_70.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+JPM/2007/page_157.pdf-2,JPM/2007/page_157.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+JPM/2007/page_157.pdf-2,JPM/2007/page_157.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+JPM/2007/page_157.pdf-2,JPM/2007/page_157.pdf,direct,SUB,1,1,,0,0,value,1,0,
+JPM/2007/page_157.pdf-2,JPM/2007/page_157.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+JPM/2007/page_157.pdf-2,JPM/2007/page_157.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+JPM/2007/page_157.pdf-2,JPM/2007/page_157.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+JPM/2007/page_157.pdf-2,JPM/2007/page_157.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2016/page_70.pdf-2,GS/2016/page_70.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+GS/2016/page_70.pdf-2,GS/2016/page_70.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+GS/2016/page_70.pdf-2,GS/2016/page_70.pdf,direct,SUB,1,1,,0,0,value,1,0,
+GS/2016/page_70.pdf-2,GS/2016/page_70.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A B
+GS/2016/page_70.pdf-2,GS/2016/page_70.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB A B
+GS/2016/page_70.pdf-2,GS/2016/page_70.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+GS/2016/page_70.pdf-2,GS/2016/page_70.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+V/2008/page_17.pdf-2,V/2008/page_17.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,AVG A B
+V/2008/page_17.pdf-2,V/2008/page_17.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,AVG A B
+V/2008/page_17.pdf-2,V/2008/page_17.pdf,direct,DIV,1,1,,0,0,value,1,0,
+V/2008/page_17.pdf-2,V/2008/page_17.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,AVG A B
+V/2008/page_17.pdf-2,V/2008/page_17.pdf,checked,DIV,1,1,0,0,0,operation,1,0,AVG A B
+V/2008/page_17.pdf-2,V/2008/page_17.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+V/2008/page_17.pdf-2,V/2008/page_17.pdf,routed,DIV,1,1,0,0,0,operation,1,0,AVG A B
+AON/2009/page_48.pdf-2,AON/2009/page_48.pdf,bm25_rule,MIN,1,1,1,0,0,value,0,0,MIN A B
+AON/2009/page_48.pdf-2,AON/2009/page_48.pdf,rank_rule,MIN,1,1,1,0,0,value,0,0,MIN A B
+AON/2009/page_48.pdf-2,AON/2009/page_48.pdf,direct,MIN,1,1,,0,0,value,1,0,
+AON/2009/page_48.pdf-2,AON/2009/page_48.pdf,calculator,MIN,1,1,1,0,0,value,1,0,MIN A B
+AON/2009/page_48.pdf-2,AON/2009/page_48.pdf,checked,MIN,1,1,1,0,0,value,1,0,MIN A B
+AON/2009/page_48.pdf-2,AON/2009/page_48.pdf,specialist,MIN,1,1,0,0,0,operation,0,0,DIV A B
+AON/2009/page_48.pdf-2,AON/2009/page_48.pdf,routed,MIN,1,1,1,0,0,value,1,0,MIN A B
+AON/2011/page_134.pdf-3,AON/2011/page_134.pdf,bm25_rule,MAX,1,1,1,1,1,correct,0,0,MAX A B
+AON/2011/page_134.pdf-3,AON/2011/page_134.pdf,rank_rule,MAX,1,1,1,1,1,correct,0,0,MAX A B
+AON/2011/page_134.pdf-3,AON/2011/page_134.pdf,direct,MAX,1,1,,1,1,correct,1,0,
+AON/2011/page_134.pdf-3,AON/2011/page_134.pdf,calculator,MAX,1,1,1,1,1,correct,1,0,MAX A B
+AON/2011/page_134.pdf-3,AON/2011/page_134.pdf,checked,MAX,1,1,1,1,1,correct,1,0,MAX A B
+AON/2011/page_134.pdf-3,AON/2011/page_134.pdf,specialist,MAX,1,1,1,1,1,correct,0,0,MAX A B
+AON/2011/page_134.pdf-3,AON/2011/page_134.pdf,routed,MAX,1,1,1,1,1,correct,1,0,MAX A B
+LMT/2015/page_99.pdf-1,LMT/2015/page_99.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2015/page_99.pdf-1,LMT/2015/page_99.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2015/page_99.pdf-1,LMT/2015/page_99.pdf,direct,SUB,1,1,,0,0,value,1,0,
+LMT/2015/page_99.pdf-1,LMT/2015/page_99.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+LMT/2015/page_99.pdf-1,LMT/2015/page_99.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+LMT/2015/page_99.pdf-1,LMT/2015/page_99.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+LMT/2015/page_99.pdf-1,LMT/2015/page_99.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+APD/2013/page_40.pdf-1,APD/2013/page_40.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+APD/2013/page_40.pdf-1,APD/2013/page_40.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+APD/2013/page_40.pdf-1,APD/2013/page_40.pdf,direct,AVG,1,1,,0,0,value,1,0,
+APD/2013/page_40.pdf-1,APD/2013/page_40.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+APD/2013/page_40.pdf-1,APD/2013/page_40.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+APD/2013/page_40.pdf-1,APD/2013/page_40.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+APD/2013/page_40.pdf-1,APD/2013/page_40.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+GS/2013/page_152.pdf-3,GS/2013/page_152.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+GS/2013/page_152.pdf-3,GS/2013/page_152.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+GS/2013/page_152.pdf-3,GS/2013/page_152.pdf,direct,AVG,1,1,,0,0,value,1,0,
+GS/2013/page_152.pdf-3,GS/2013/page_152.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+GS/2013/page_152.pdf-3,GS/2013/page_152.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+GS/2013/page_152.pdf-3,GS/2013/page_152.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+GS/2013/page_152.pdf-3,GS/2013/page_152.pdf,routed,AVG,1,1,1,1,1,correct,1,0,AVG A B
+IP/2005/page_19.pdf-1,IP/2005/page_19.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+IP/2005/page_19.pdf-1,IP/2005/page_19.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+IP/2005/page_19.pdf-1,IP/2005/page_19.pdf,direct,SUB,1,1,,1,1,correct,1,0,
+IP/2005/page_19.pdf-1,IP/2005/page_19.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+IP/2005/page_19.pdf-1,IP/2005/page_19.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+IP/2005/page_19.pdf-1,IP/2005/page_19.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+IP/2005/page_19.pdf-1,IP/2005/page_19.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+BLL/2007/page_47.pdf-2,BLL/2007/page_47.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+BLL/2007/page_47.pdf-2,BLL/2007/page_47.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+BLL/2007/page_47.pdf-2,BLL/2007/page_47.pdf,direct,DIV,1,1,,0,0,value,1,0,
+BLL/2007/page_47.pdf-2,BLL/2007/page_47.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,MUL A C
+BLL/2007/page_47.pdf-2,BLL/2007/page_47.pdf,checked,DIV,1,1,0,0,0,operation,1,0,MUL A C
+BLL/2007/page_47.pdf-2,BLL/2007/page_47.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+BLL/2007/page_47.pdf-2,BLL/2007/page_47.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+LMT/2016/page_48.pdf-1,LMT/2016/page_48.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2016/page_48.pdf-1,LMT/2016/page_48.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2016/page_48.pdf-1,LMT/2016/page_48.pdf,direct,AVG,1,1,,0,0,value,1,0,
+LMT/2016/page_48.pdf-1,LMT/2016/page_48.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2016/page_48.pdf-1,LMT/2016/page_48.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+LMT/2016/page_48.pdf-1,LMT/2016/page_48.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2016/page_48.pdf-1,LMT/2016/page_48.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AAPL/2014/page_38.pdf-4,AAPL/2014/page_38.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+AAPL/2014/page_38.pdf-4,AAPL/2014/page_38.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+AAPL/2014/page_38.pdf-4,AAPL/2014/page_38.pdf,direct,SUB,1,1,,0,0,value,1,0,
+AAPL/2014/page_38.pdf-4,AAPL/2014/page_38.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A C
+AAPL/2014/page_38.pdf-4,AAPL/2014/page_38.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB B C
+AAPL/2014/page_38.pdf-4,AAPL/2014/page_38.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB B C
+AAPL/2014/page_38.pdf-4,AAPL/2014/page_38.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB B C
+CNP/2010/page_31.pdf-1,CNP/2010/page_31.pdf,bm25_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+CNP/2010/page_31.pdf-1,CNP/2010/page_31.pdf,rank_rule,DIV,1,1,1,0,0,value,0,0,DIV A B
+CNP/2010/page_31.pdf-1,CNP/2010/page_31.pdf,direct,DIV,1,1,,0,0,value,1,0,
+CNP/2010/page_31.pdf-1,CNP/2010/page_31.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,MUL A C
+CNP/2010/page_31.pdf-1,CNP/2010/page_31.pdf,checked,DIV,1,1,0,0,0,operation,1,0,MUL A C
+CNP/2010/page_31.pdf-1,CNP/2010/page_31.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+CNP/2010/page_31.pdf-1,CNP/2010/page_31.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+GPN/2017/page_77.pdf-1,GPN/2017/page_77.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUM A A
+GPN/2017/page_77.pdf-1,GPN/2017/page_77.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUM A A
+GPN/2017/page_77.pdf-1,GPN/2017/page_77.pdf,direct,DIV,1,1,,0,0,value,1,0,
+GPN/2017/page_77.pdf-1,GPN/2017/page_77.pdf,calculator,DIV,1,0,1,0,0,invalid,1,0,DIV A B
+GPN/2017/page_77.pdf-1,GPN/2017/page_77.pdf,checked,DIV,1,1,0,0,0,operation,1,1,SUM A A
+GPN/2017/page_77.pdf-1,GPN/2017/page_77.pdf,specialist,DIV,1,1,0,0,0,operation,0,0,SUM A A
+GPN/2017/page_77.pdf-1,GPN/2017/page_77.pdf,routed,DIV,1,1,0,0,0,operation,0,0,SUM A A
+HIG/2008/page_318.pdf-3,HIG/2008/page_318.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+HIG/2008/page_318.pdf-3,HIG/2008/page_318.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+HIG/2008/page_318.pdf-3,HIG/2008/page_318.pdf,direct,SUB,1,1,,1,1,correct,1,0,
+HIG/2008/page_318.pdf-3,HIG/2008/page_318.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+HIG/2008/page_318.pdf-3,HIG/2008/page_318.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+HIG/2008/page_318.pdf-3,HIG/2008/page_318.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+HIG/2008/page_318.pdf-3,HIG/2008/page_318.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+MRO/2006/page_33.pdf-3,MRO/2006/page_33.pdf,bm25_rule,AVG,0,1,1,0,0,retrieval,0,0,AVG A B
+MRO/2006/page_33.pdf-3,MRO/2006/page_33.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+MRO/2006/page_33.pdf-3,MRO/2006/page_33.pdf,direct,AVG,1,1,,0,0,value,1,0,
+MRO/2006/page_33.pdf-3,MRO/2006/page_33.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+MRO/2006/page_33.pdf-3,MRO/2006/page_33.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+MRO/2006/page_33.pdf-3,MRO/2006/page_33.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+MRO/2006/page_33.pdf-3,MRO/2006/page_33.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LMT/2017/page_80.pdf-3,LMT/2017/page_80.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+LMT/2017/page_80.pdf-3,LMT/2017/page_80.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+LMT/2017/page_80.pdf-3,LMT/2017/page_80.pdf,direct,SUB,1,1,,0,0,value,1,0,
+LMT/2017/page_80.pdf-3,LMT/2017/page_80.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB B C
+LMT/2017/page_80.pdf-3,LMT/2017/page_80.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB B C
+LMT/2017/page_80.pdf-3,LMT/2017/page_80.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB B C
+LMT/2017/page_80.pdf-3,LMT/2017/page_80.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB B C
+PM/2017/page_99.pdf-3,PM/2017/page_99.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+PM/2017/page_99.pdf-3,PM/2017/page_99.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+PM/2017/page_99.pdf-3,PM/2017/page_99.pdf,direct,SUB,1,1,,0,0,value,1,0,
+PM/2017/page_99.pdf-3,PM/2017/page_99.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PM/2017/page_99.pdf-3,PM/2017/page_99.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PM/2017/page_99.pdf-3,PM/2017/page_99.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+PM/2017/page_99.pdf-3,PM/2017/page_99.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+DISCA/2012/page_39.pdf-2,DISCA/2012/page_39.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A C
+DISCA/2012/page_39.pdf-2,DISCA/2012/page_39.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A C
+DISCA/2012/page_39.pdf-2,DISCA/2012/page_39.pdf,direct,SUB,1,1,,0,0,value,1,0,
+DISCA/2012/page_39.pdf-2,DISCA/2012/page_39.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A C
+DISCA/2012/page_39.pdf-2,DISCA/2012/page_39.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB A C
+DISCA/2012/page_39.pdf-2,DISCA/2012/page_39.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A C
+DISCA/2012/page_39.pdf-2,DISCA/2012/page_39.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A C
+MAS/2018/page_35.pdf-2,MAS/2018/page_35.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+MAS/2018/page_35.pdf-2,MAS/2018/page_35.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+MAS/2018/page_35.pdf-2,MAS/2018/page_35.pdf,direct,SUB,1,1,,0,0,value,1,0,
+MAS/2018/page_35.pdf-2,MAS/2018/page_35.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB A B
+MAS/2018/page_35.pdf-2,MAS/2018/page_35.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB A B
+MAS/2018/page_35.pdf-2,MAS/2018/page_35.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+MAS/2018/page_35.pdf-2,MAS/2018/page_35.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+FBHS/2017/page_76.pdf-2,FBHS/2017/page_76.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,DIV A B
+FBHS/2017/page_76.pdf-2,FBHS/2017/page_76.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,DIV A B
+FBHS/2017/page_76.pdf-2,FBHS/2017/page_76.pdf,direct,SUB,1,1,,0,0,value,1,0,
+FBHS/2017/page_76.pdf-2,FBHS/2017/page_76.pdf,calculator,SUB,1,1,0,0,0,operation,1,0,MUL A B
+FBHS/2017/page_76.pdf-2,FBHS/2017/page_76.pdf,checked,SUB,1,1,0,0,0,operation,1,0,MUL A B
+FBHS/2017/page_76.pdf-2,FBHS/2017/page_76.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+FBHS/2017/page_76.pdf-2,FBHS/2017/page_76.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CME/2017/page_97.pdf-1,CME/2017/page_97.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CME/2017/page_97.pdf-1,CME/2017/page_97.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CME/2017/page_97.pdf-1,CME/2017/page_97.pdf,direct,SUB,1,1,,0,0,value,1,0,
+CME/2017/page_97.pdf-1,CME/2017/page_97.pdf,calculator,SUB,1,1,0,0,0,operation,1,0,SUM A B
+CME/2017/page_97.pdf-1,CME/2017/page_97.pdf,checked,SUB,1,1,0,0,0,operation,1,0,SUM A B
+CME/2017/page_97.pdf-1,CME/2017/page_97.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+CME/2017/page_97.pdf-1,CME/2017/page_97.pdf,routed,SUB,1,1,0,0,0,operation,1,0,SUM A B
+HOLX/2008/page_84.pdf-1,HOLX/2008/page_84.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+HOLX/2008/page_84.pdf-1,HOLX/2008/page_84.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+HOLX/2008/page_84.pdf-1,HOLX/2008/page_84.pdf,direct,DIV,1,1,,0,0,value,1,0,
+HOLX/2008/page_84.pdf-1,HOLX/2008/page_84.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,SUM A B
+HOLX/2008/page_84.pdf-1,HOLX/2008/page_84.pdf,checked,DIV,1,1,0,0,0,operation,1,0,SUM A B
+HOLX/2008/page_84.pdf-1,HOLX/2008/page_84.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+HOLX/2008/page_84.pdf-1,HOLX/2008/page_84.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+ZBH/2003/page_58.pdf-2,ZBH/2003/page_58.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ZBH/2003/page_58.pdf-2,ZBH/2003/page_58.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ZBH/2003/page_58.pdf-2,ZBH/2003/page_58.pdf,direct,SUB,1,1,,0,0,value,1,0,
+ZBH/2003/page_58.pdf-2,ZBH/2003/page_58.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+ZBH/2003/page_58.pdf-2,ZBH/2003/page_58.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+ZBH/2003/page_58.pdf-2,ZBH/2003/page_58.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+ZBH/2003/page_58.pdf-2,ZBH/2003/page_58.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+GS/2016/page_77.pdf-2,GS/2016/page_77.pdf,bm25_rule,SUM,1,1,1,1,1,correct,0,0,SUM A B
+GS/2016/page_77.pdf-2,GS/2016/page_77.pdf,rank_rule,SUM,1,1,1,1,1,correct,0,0,SUM A B
+GS/2016/page_77.pdf-2,GS/2016/page_77.pdf,direct,SUM,1,1,,0,0,value,1,0,
+GS/2016/page_77.pdf-2,GS/2016/page_77.pdf,calculator,SUM,1,1,1,1,1,correct,1,0,SUM A B
+GS/2016/page_77.pdf-2,GS/2016/page_77.pdf,checked,SUM,1,1,1,1,1,correct,1,0,SUM A B
+GS/2016/page_77.pdf-2,GS/2016/page_77.pdf,specialist,SUM,1,1,1,1,1,correct,0,0,SUM A B
+GS/2016/page_77.pdf-2,GS/2016/page_77.pdf,routed,SUM,1,1,1,1,1,correct,0,0,SUM A B
+AAPL/2014/page_38.pdf-1,AAPL/2014/page_38.pdf,bm25_rule,MAX,1,1,1,1,1,correct,0,0,MAX A B
+AAPL/2014/page_38.pdf-1,AAPL/2014/page_38.pdf,rank_rule,MAX,1,1,1,1,1,correct,0,0,MAX A B
+AAPL/2014/page_38.pdf-1,AAPL/2014/page_38.pdf,direct,MAX,1,1,,0,0,value,1,0,
+AAPL/2014/page_38.pdf-1,AAPL/2014/page_38.pdf,calculator,MAX,1,1,1,1,1,correct,1,0,MAX A B
+AAPL/2014/page_38.pdf-1,AAPL/2014/page_38.pdf,checked,MAX,1,1,1,1,1,correct,1,0,MAX A B
+AAPL/2014/page_38.pdf-1,AAPL/2014/page_38.pdf,specialist,MAX,1,1,1,1,1,correct,0,0,MAX A B
+AAPL/2014/page_38.pdf-1,AAPL/2014/page_38.pdf,routed,MAX,1,1,1,1,1,correct,1,0,MAX A B
+AAPL/2014/page_38.pdf-2,AAPL/2014/page_38.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AAPL/2014/page_38.pdf-2,AAPL/2014/page_38.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AAPL/2014/page_38.pdf-2,AAPL/2014/page_38.pdf,direct,SUB,1,1,,0,0,value,1,0,
+AAPL/2014/page_38.pdf-2,AAPL/2014/page_38.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+AAPL/2014/page_38.pdf-2,AAPL/2014/page_38.pdf,checked,SUB,1,1,1,1,1,correct,1,0,SUB A B
+AAPL/2014/page_38.pdf-2,AAPL/2014/page_38.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+AAPL/2014/page_38.pdf-2,AAPL/2014/page_38.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+SYY/2019/page_9.pdf-1,SYY/2019/page_9.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+SYY/2019/page_9.pdf-1,SYY/2019/page_9.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+SYY/2019/page_9.pdf-1,SYY/2019/page_9.pdf,direct,SUB,1,1,,0,0,value,1,0,
+SYY/2019/page_9.pdf-1,SYY/2019/page_9.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB B C
+SYY/2019/page_9.pdf-1,SYY/2019/page_9.pdf,checked,SUB,1,1,1,0,0,value,1,0,SUB B C
+SYY/2019/page_9.pdf-1,SYY/2019/page_9.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB B C
+SYY/2019/page_9.pdf-1,SYY/2019/page_9.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB B C
+AON/2009/page_46.pdf-1,AON/2009/page_46.pdf,bm25_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AON/2009/page_46.pdf-1,AON/2009/page_46.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AON/2009/page_46.pdf-1,AON/2009/page_46.pdf,direct,AVG,1,1,,0,0,value,1,0,
+AON/2009/page_46.pdf-1,AON/2009/page_46.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+AON/2009/page_46.pdf-1,AON/2009/page_46.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+AON/2009/page_46.pdf-1,AON/2009/page_46.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+AON/2009/page_46.pdf-1,AON/2009/page_46.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+BLL/2007/page_35.pdf-2,BLL/2007/page_35.pdf,bm25_rule,MUL,0,1,0,0,0,retrieval,0,0,SUM A B
+BLL/2007/page_35.pdf-2,BLL/2007/page_35.pdf,rank_rule,MUL,1,1,0,0,0,operation,0,0,SUM A B
+BLL/2007/page_35.pdf-2,BLL/2007/page_35.pdf,direct,MUL,1,1,,0,0,value,1,0,
+BLL/2007/page_35.pdf-2,BLL/2007/page_35.pdf,calculator,MUL,1,1,0,0,0,operation,1,0,SUM A B
+BLL/2007/page_35.pdf-2,BLL/2007/page_35.pdf,checked,MUL,1,1,0,0,0,operation,1,0,SUM A B
+BLL/2007/page_35.pdf-2,BLL/2007/page_35.pdf,specialist,MUL,1,1,0,0,0,operation,0,0,DIV A B
+BLL/2007/page_35.pdf-2,BLL/2007/page_35.pdf,routed,MUL,1,1,0,0,0,operation,1,0,SUM A B
+IPG/2008/page_21.pdf-4,IPG/2008/page_21.pdf,bm25_rule,MUL,1,1,0,0,0,operation,0,0,SUB A B
+IPG/2008/page_21.pdf-4,IPG/2008/page_21.pdf,rank_rule,MUL,1,1,0,0,0,operation,0,0,SUB A B
+IPG/2008/page_21.pdf-4,IPG/2008/page_21.pdf,direct,MUL,1,1,,0,0,value,1,0,
+IPG/2008/page_21.pdf-4,IPG/2008/page_21.pdf,calculator,MUL,1,1,0,0,0,operation,1,0,SUB B C
+IPG/2008/page_21.pdf-4,IPG/2008/page_21.pdf,checked,MUL,1,1,0,0,0,operation,1,0,SUB B C
+IPG/2008/page_21.pdf-4,IPG/2008/page_21.pdf,specialist,MUL,1,1,1,1,1,correct,0,0,MUL A B
+IPG/2008/page_21.pdf-4,IPG/2008/page_21.pdf,routed,MUL,1,1,1,1,1,correct,0,0,MUL A B
+PM/2017/page_99.pdf-4,PM/2017/page_99.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+PM/2017/page_99.pdf-4,PM/2017/page_99.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,AVG A B
+PM/2017/page_99.pdf-4,PM/2017/page_99.pdf,direct,SUB,1,1,,0,0,value,1,0,
+PM/2017/page_99.pdf-4,PM/2017/page_99.pdf,calculator,SUB,1,1,1,1,1,correct,1,0,SUB A B
+PM/2017/page_99.pdf-4,PM/2017/page_99.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB B C
+PM/2017/page_99.pdf-4,PM/2017/page_99.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB B C
+PM/2017/page_99.pdf-4,PM/2017/page_99.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB B C
+JKHY/2014/page_30.pdf-1,JKHY/2014/page_30.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,SUM A B
+JKHY/2014/page_30.pdf-1,JKHY/2014/page_30.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,SUM A B
+JKHY/2014/page_30.pdf-1,JKHY/2014/page_30.pdf,direct,SUB,1,1,,0,0,value,1,0,
+JKHY/2014/page_30.pdf-1,JKHY/2014/page_30.pdf,calculator,SUB,1,1,0,0,0,operation,1,0,SUM A B
+JKHY/2014/page_30.pdf-1,JKHY/2014/page_30.pdf,checked,SUB,1,1,0,0,0,operation,1,0,SUM A B
+JKHY/2014/page_30.pdf-1,JKHY/2014/page_30.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+JKHY/2014/page_30.pdf-1,JKHY/2014/page_30.pdf,routed,SUB,1,1,1,0,0,value,0,0,SUB A B
+AAPL/2004/page_36.pdf-1,AAPL/2004/page_36.pdf,bm25_rule,MAX,1,1,0,0,0,operation,0,0,SUB A B
+AAPL/2004/page_36.pdf-1,AAPL/2004/page_36.pdf,rank_rule,MAX,1,1,0,0,0,operation,0,0,SUB A B
+AAPL/2004/page_36.pdf-1,AAPL/2004/page_36.pdf,direct,MAX,1,1,,1,1,correct,1,0,
+AAPL/2004/page_36.pdf-1,AAPL/2004/page_36.pdf,calculator,MAX,1,1,1,1,1,correct,1,0,MAX A B
+AAPL/2004/page_36.pdf-1,AAPL/2004/page_36.pdf,checked,MAX,1,1,1,1,1,correct,1,0,MAX A B
+AAPL/2004/page_36.pdf-1,AAPL/2004/page_36.pdf,specialist,MAX,1,1,1,1,1,correct,0,0,MAX A B
+AAPL/2004/page_36.pdf-1,AAPL/2004/page_36.pdf,routed,MAX,1,1,1,1,1,correct,0,0,MAX A B
+IPG/2008/page_21.pdf-2,IPG/2008/page_21.pdf,bm25_rule,SUB,1,1,0,0,0,operation,0,0,SUM A B
+IPG/2008/page_21.pdf-2,IPG/2008/page_21.pdf,rank_rule,SUB,1,1,0,0,0,operation,0,0,SUM A B
+IPG/2008/page_21.pdf-2,IPG/2008/page_21.pdf,direct,SUB,1,1,,0,0,value,1,0,
+IPG/2008/page_21.pdf-2,IPG/2008/page_21.pdf,calculator,SUB,1,1,0,0,0,operation,1,0,SUM A B
+IPG/2008/page_21.pdf-2,IPG/2008/page_21.pdf,checked,SUB,1,1,0,0,0,operation,1,0,SUM A B
+IPG/2008/page_21.pdf-2,IPG/2008/page_21.pdf,specialist,SUB,1,1,0,0,0,operation,0,0,MUL A B
+IPG/2008/page_21.pdf-2,IPG/2008/page_21.pdf,routed,SUB,1,1,0,0,0,operation,0,0,MUL A B
+VNO/2012/page_84.pdf-1,VNO/2012/page_84.pdf,bm25_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+VNO/2012/page_84.pdf-1,VNO/2012/page_84.pdf,rank_rule,SUB,1,1,1,0,0,value,0,0,SUB A B
+VNO/2012/page_84.pdf-1,VNO/2012/page_84.pdf,direct,SUB,1,1,,0,0,value,1,0,
+VNO/2012/page_84.pdf-1,VNO/2012/page_84.pdf,calculator,SUB,1,1,0,0,0,operation,1,0,SUM A B
+VNO/2012/page_84.pdf-1,VNO/2012/page_84.pdf,checked,SUB,1,1,0,0,0,operation,1,0,SUM A B
+VNO/2012/page_84.pdf-1,VNO/2012/page_84.pdf,specialist,SUB,1,1,1,0,0,value,0,0,SUB A B
+VNO/2012/page_84.pdf-1,VNO/2012/page_84.pdf,routed,SUB,1,1,0,0,0,operation,1,0,SUM A B
+ABMD/2009/page_56.pdf-2,ABMD/2009/page_56.pdf,bm25_rule,DIV,0,0,0,0,0,retrieval,0,0,
+ABMD/2009/page_56.pdf-2,ABMD/2009/page_56.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+ABMD/2009/page_56.pdf-2,ABMD/2009/page_56.pdf,direct,DIV,1,1,,0,0,value,1,0,
+ABMD/2009/page_56.pdf-2,ABMD/2009/page_56.pdf,calculator,DIV,1,1,1,0,0,value,1,0,DIV B C
+ABMD/2009/page_56.pdf-2,ABMD/2009/page_56.pdf,checked,DIV,1,1,1,0,0,value,1,0,DIV B C
+ABMD/2009/page_56.pdf-2,ABMD/2009/page_56.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+ABMD/2009/page_56.pdf-2,ABMD/2009/page_56.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+ABMD/2009/page_56.pdf-3,ABMD/2009/page_56.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+ABMD/2009/page_56.pdf-3,ABMD/2009/page_56.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+ABMD/2009/page_56.pdf-3,ABMD/2009/page_56.pdf,direct,DIV,1,1,,0,0,value,1,0,
+ABMD/2009/page_56.pdf-3,ABMD/2009/page_56.pdf,calculator,DIV,1,1,1,0,0,value,1,0,DIV B C
+ABMD/2009/page_56.pdf-3,ABMD/2009/page_56.pdf,checked,DIV,1,1,1,0,0,value,1,0,DIV B C
+ABMD/2009/page_56.pdf-3,ABMD/2009/page_56.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+ABMD/2009/page_56.pdf-3,ABMD/2009/page_56.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+IP/2009/page_37.pdf-3,IP/2009/page_37.pdf,bm25_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+IP/2009/page_37.pdf-3,IP/2009/page_37.pdf,rank_rule,SUB,1,1,1,1,1,correct,0,0,SUB A B
+IP/2009/page_37.pdf-3,IP/2009/page_37.pdf,direct,SUB,1,1,,0,0,value,1,0,
+IP/2009/page_37.pdf-3,IP/2009/page_37.pdf,calculator,SUB,1,1,1,0,0,value,1,0,SUB B C
+IP/2009/page_37.pdf-3,IP/2009/page_37.pdf,checked,SUB,1,1,1,1,1,correct,1,1,SUB A B
+IP/2009/page_37.pdf-3,IP/2009/page_37.pdf,specialist,SUB,1,1,1,1,1,correct,0,0,SUB A B
+IP/2009/page_37.pdf-3,IP/2009/page_37.pdf,routed,SUB,1,1,1,1,1,correct,0,0,SUB A B
+IP/2009/page_37.pdf-4,IP/2009/page_37.pdf,bm25_rule,AVG,0,0,0,0,0,retrieval,0,0,
+IP/2009/page_37.pdf-4,IP/2009/page_37.pdf,rank_rule,AVG,1,1,1,1,1,correct,0,0,AVG A B
+IP/2009/page_37.pdf-4,IP/2009/page_37.pdf,direct,AVG,1,1,,0,0,value,1,0,
+IP/2009/page_37.pdf-4,IP/2009/page_37.pdf,calculator,AVG,1,1,1,1,1,correct,1,0,AVG A B
+IP/2009/page_37.pdf-4,IP/2009/page_37.pdf,checked,AVG,1,1,1,1,1,correct,1,0,AVG A B
+IP/2009/page_37.pdf-4,IP/2009/page_37.pdf,specialist,AVG,1,1,1,1,1,correct,0,0,AVG A B
+IP/2009/page_37.pdf-4,IP/2009/page_37.pdf,routed,AVG,1,1,1,1,1,correct,0,0,AVG A B
+LKQ/2018/page_83.pdf-2,LKQ/2018/page_83.pdf,bm25_rule,SUB,1,0,1,0,0,invalid,0,0,SUB A A
+LKQ/2018/page_83.pdf-2,LKQ/2018/page_83.pdf,rank_rule,SUB,0,0,1,0,0,retrieval,0,0,SUB A A
+LKQ/2018/page_83.pdf-2,LKQ/2018/page_83.pdf,direct,SUB,0,1,,0,0,retrieval,1,0,
+LKQ/2018/page_83.pdf-2,LKQ/2018/page_83.pdf,calculator,SUB,0,0,1,0,0,retrieval,1,0,SUB A C
+LKQ/2018/page_83.pdf-2,LKQ/2018/page_83.pdf,checked,SUB,0,0,1,0,0,retrieval,1,1,SUB A A
+LKQ/2018/page_83.pdf-2,LKQ/2018/page_83.pdf,specialist,SUB,0,0,1,0,0,retrieval,0,0,SUB A A
+LKQ/2018/page_83.pdf-2,LKQ/2018/page_83.pdf,routed,SUB,0,0,1,0,0,retrieval,0,0,SUB A A
+BLK/2012/page_37.pdf-3,BLK/2012/page_37.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+BLK/2012/page_37.pdf-3,BLK/2012/page_37.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+BLK/2012/page_37.pdf-3,BLK/2012/page_37.pdf,direct,DIV,1,1,,0,0,value,1,0,
+BLK/2012/page_37.pdf-3,BLK/2012/page_37.pdf,calculator,DIV,1,1,0,0,0,operation,1,0,ADD A B
+BLK/2012/page_37.pdf-3,BLK/2012/page_37.pdf,checked,DIV,1,1,0,0,0,operation,1,0,ADD A B
+BLK/2012/page_37.pdf-3,BLK/2012/page_37.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+BLK/2012/page_37.pdf-3,BLK/2012/page_37.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+UNP/2013/page_44.pdf-2,UNP/2013/page_44.pdf,bm25_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+UNP/2013/page_44.pdf-2,UNP/2013/page_44.pdf,rank_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+UNP/2013/page_44.pdf-2,UNP/2013/page_44.pdf,direct,SUB,0,1,,0,0,retrieval,1,0,
+UNP/2013/page_44.pdf-2,UNP/2013/page_44.pdf,calculator,SUB,0,1,1,0,0,retrieval,1,0,SUB B C
+UNP/2013/page_44.pdf-2,UNP/2013/page_44.pdf,checked,SUB,0,1,1,0,0,retrieval,1,0,SUB B C
+UNP/2013/page_44.pdf-2,UNP/2013/page_44.pdf,specialist,SUB,0,1,1,0,0,retrieval,0,0,SUB B C
+UNP/2013/page_44.pdf-2,UNP/2013/page_44.pdf,routed,SUB,0,1,1,0,0,retrieval,0,0,SUB B C
+BLK/2012/page_37.pdf-4,BLK/2012/page_37.pdf,bm25_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+BLK/2012/page_37.pdf-4,BLK/2012/page_37.pdf,rank_rule,DIV,1,1,0,0,0,operation,0,0,SUB A B
+BLK/2012/page_37.pdf-4,BLK/2012/page_37.pdf,direct,DIV,1,1,,0,0,value,1,0,
+BLK/2012/page_37.pdf-4,BLK/2012/page_37.pdf,calculator,DIV,1,1,1,0,0,value,1,0,DIV A B
+BLK/2012/page_37.pdf-4,BLK/2012/page_37.pdf,checked,DIV,1,1,1,0,0,value,1,0,DIV A B
+BLK/2012/page_37.pdf-4,BLK/2012/page_37.pdf,specialist,DIV,1,1,1,0,0,value,0,0,DIV A B
+BLK/2012/page_37.pdf-4,BLK/2012/page_37.pdf,routed,DIV,1,1,1,0,0,value,0,0,DIV A B
+UNP/2013/page_44.pdf-3,UNP/2013/page_44.pdf,bm25_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+UNP/2013/page_44.pdf-3,UNP/2013/page_44.pdf,rank_rule,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+UNP/2013/page_44.pdf-3,UNP/2013/page_44.pdf,direct,SUB,0,1,,0,0,retrieval,1,0,
+UNP/2013/page_44.pdf-3,UNP/2013/page_44.pdf,calculator,SUB,0,1,1,0,0,retrieval,1,0,SUB A C
+UNP/2013/page_44.pdf-3,UNP/2013/page_44.pdf,checked,SUB,0,1,1,0,0,retrieval,1,1,SUB A B
+UNP/2013/page_44.pdf-3,UNP/2013/page_44.pdf,specialist,SUB,0,1,1,0,0,retrieval,0,0,SUB A B
+UNP/2013/page_44.pdf-3,UNP/2013/page_44.pdf,routed,SUB,0,1,1,0,0,retrieval,0,0,SUB A B

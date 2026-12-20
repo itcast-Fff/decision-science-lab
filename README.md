@@ -1,8 +1,22 @@
 # Decision Science Lab · 数据科学、推荐广告与大模型应用
 
-这里收录四个可以在 CPU 上复现的项目和三个数据决策案例。实证分析使用公开历史数据，中文问数评测使用自编问题。代码与报告使用 AI 辅助开发，结果为离线评估。
+项目覆盖电商履约、随机实验、推荐与广告、本地大模型应用和评测。公开数据支持 CPU 复算，中文问数使用自编回归题。代码与报告使用 AI 辅助开发，结果均为离线评估。
 
-[下载完整仓库](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip) · [问数助手快速体验](metric_lens/README.md#在本机体验) · [履约预警复现](delivery_risk/README.md#cpu-复现) · [推荐与广告 Windows 指南](CPU.md) · [算法测试](algorithm_tests/)
+## 数据与 Agent 工作台
+
+[启动与复现指南](LAB.md) · [实验和工具测试](lab_tests/) · [下载完整仓库](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip)
+
+| 项目 | 核心发现 | 复核入口 |
+| --- | --- | --- |
+| [履约指标诊断](delivery_risk/#月度服务结果诊断) | 3 月有 168 单承诺日当天签收。改用自然日后，晚到率从 21.36% 调整到 18.96%。 | [三种口径](delivery_risk/results/denominators.csv) |
+| [随机实验设计与复盘](experiment_lab/) | 6.4 万名客户，比较三种调整方案。2,000 次 A/A 模拟中，固定终点误报率 4.40%，四次查看遇显著即停为 11.70%。 | [模拟详情](experiment_lab/results/monitoring.csv) |
+| [中文订单分析助手](field_agent/) | 只读 SQL、环比和州级分解。自编测试中完成 28/30 道可答题，拦截 12/12 道超范围请求。 | [生成的简报](field_agent/results/report.md) |
+| [财报检索与本地问答](report_rag/) | FinQA 开发集 883 题，页内 Recall@3 从 BM25 的 69.36% 提高至 84.49%，去掉结构等特征后为 74.29%。 | [六种检索方案](report_rag/results/metrics.csv) |
+| [工具调用评测](agent_eval/) | 140 道单步计算题，证据和数值同时正确的题数从工具组 57 道增至校验组 66 道。轻量分类器配合计算器答对 72 道。 | [逐题结果](agent_eval/results/decisions.csv) |
+
+在仓库根目录安装 `requirements.txt` 后运行 `python workbench.py`，打开 <http://127.0.0.1:8766>。Windows 双击 `run_lab.cmd` 可从公开数据复算，默认回放本地模型输出。
+
+[问数助手快速体验](metric_lens/README.md#在本机体验) · [履约预警复现](delivery_risk/README.md#cpu-复现) · [推荐与广告 Windows 指南](CPU.md) · [算法测试](algorithm_tests/)
 
 ## 电商履约与中文问数
 

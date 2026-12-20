@@ -1,0 +1,17 @@
+policy,task,size,sum
+hybrid,compare,11,11
+hybrid,explain,7,5
+hybrid,lookup,12,12
+hybrid,reject,12,12
+model,compare,11,11
+model,explain,7,5
+model,lookup,12,12
+model,reject,12,12
+rules,compare,11,6
+rules,explain,7,5
+rules,lookup,12,6
+rules,reject,12,12
+unchecked,compare,11,11
+unchecked,explain,7,5
+unchecked,lookup,12,12
+unchecked,reject,12,4
