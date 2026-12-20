@@ -1,0 +1,26 @@
+{
+  "splits": [
+    {
+      "split": "train",
+      "messages": 3345,
+      "templates": 3054,
+      "spam": 449
+    },
+    {
+      "split": "valid",
+      "messages": 1115,
+      "templates": 1021,
+      "spam": 149
+    },
+    {
+      "split": "test",
+      "messages": 1114,
+      "templates": 1021,
+      "spam": 149
+    }
+  ],
+  "high": 0.7,
+  "low": 0.15,
+  "ap": 0.980386597439858,
+  "test_auto_guardrail": true
+}

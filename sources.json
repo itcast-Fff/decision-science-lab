@@ -1,0 +1,5 @@
+{
+  "events_log.csv.gz": "https://raw.githubusercontent.com/wikimedia-research/Discovery-Hiring-Analyst-2016/8308373f577743fc500eee0f2d59fbb0e06449f9/events_log.csv.gz",
+  "messages.tsv": "https://raw.githubusercontent.com/justmarkham/pycon-2016-tutorial/61c51b26e73ecfc6aa774aea3673c3b122804343/data/sms.tsv",
+  "hillstrom.csv": "https://raw.githubusercontent.com/W-Tran/uplift-modelling/ea030d860f334485930d4eb5603bdbb02616dc8e/data/hillstrom/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv"
+}

@@ -1,0 +1,38 @@
+{
+  "total": 64000,
+  "train": 32000,
+  "validation": 12800,
+  "test": 19200,
+  "srm_p": 0.9036929575604196,
+  "single_arm": "Mens E-Mail",
+  "chosen_model": "logit",
+  "chosen_share": 0.3,
+  "validation_net_positive": true,
+  "paired_differences_per_1000": {
+    "lottery": [
+      6.7711,
+      0.548,
+      12.9942
+    ],
+    "response": [
+      3.2793,
+      -2.7232,
+      9.2819
+    ],
+    "single": [
+      2.6581,
+      -2.2771,
+      7.5933
+    ],
+    "fixed_recipients": [
+      0.8871,
+      -2.8933,
+      4.6675
+    ],
+    "single_vs_lottery": [
+      4.113,
+      -1.7341,
+      9.9601
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "events": 400165,
+  "duplicates": 0,
+  "all_sessions": 68028,
+  "search_sessions": 67951,
+  "orphan_sessions": 77,
+  "searches": 136234,
+  "overall_ctr": 0.3882062074141661,
+  "query_zero_rate": 0.18444000763392399,
+  "gap_b_minus_a_pp": [
+    -49.5732,
+    -50.2305,
+    -48.9159
+  ],
+  "mix_pp": -1.5706880583785479,
+  "within_pp": -48.00251891609339,
+  "complete_days_pp": [
+    -49.7663,
+    -50.4651,
+    -49.0674
+  ],
+  "single_query_pp": [
+    -82.1281,
+    -82.5413,
+    -81.7149
+  ]
+}
