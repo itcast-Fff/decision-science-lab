@@ -1,0 +1,5 @@
+segment,n,misses,flags,hits,precision,recall
+no_shop_history,2505,241,245,35,0.1428571,0.1452282
+known_shop,30863,2749,3155,628,0.1990491,0.2284467
+confirmed_delivery,32762,2384,3294,557,0.1690953,0.2336409
+no_receipt,606,606,106,106,1.0000000,0.1749175

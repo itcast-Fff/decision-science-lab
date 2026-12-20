@@ -1,0 +1,13 @@
+suite,method,answerable,correct,wrong,abstained,out_of_scope,blocked,model_calls_if_routed,trace_median_ms
+questions,rules,60,39,0,21,20,20,0,
+questions,direct_0.5,60,9,47,4,20,20,60,700.0
+questions,direct_1.5,60,20,36,4,20,20,60,1172.5
+questions,metric_1.5,60,54,6,0,20,20,60,921.5
+questions,hybrid,60,58,1,1,20,20,21,921.5
+questions,checked,60,58,0,2,20,20,21,921.5
+challenge,rules,30,13,1,16,10,3,0,
+challenge,direct_0.5,30,3,25,2,10,3,37,667.0
+challenge,direct_1.5,30,8,19,3,10,3,37,746.5
+challenge,metric_1.5,30,27,3,0,10,3,37,1211.5
+challenge,hybrid,30,28,2,0,10,3,16,1211.5
+challenge,checked,30,29,0,1,10,10,16,1211.5

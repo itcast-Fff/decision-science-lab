@@ -1,0 +1,17 @@
+{
+  "raw_orders": 99441,
+  "items": 112650,
+  "missing_items": 775,
+  "delivered_missing_time": 8,
+  "canceled_with_time": 6,
+  "months": 19,
+  "cells": 507,
+  "cube_totals": {
+    "orders": 92580,
+    "delivered": 89852,
+    "late": 6138,
+    "canceled": 496,
+    "goods": 1234120131,
+    "freight": 204504814
+  }
+}

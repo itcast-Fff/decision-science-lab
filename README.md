@@ -1,8 +1,19 @@
-# Decision Science Lab · 推荐、搜索广告与数据决策
+# Decision Science Lab · 数据科学、推荐广告与大模型应用
 
-两个可在 CPU 上复现的算法项目，另有三个数据决策案例。所有实验均基于公开历史数据。代码与报告使用 AI 辅助开发，结果为离线评估。
+这里收录四个可以在 CPU 上复现的项目和三个数据决策案例。实证分析使用公开历史数据，中文问数评测使用自编问题。代码与报告使用 AI 辅助开发，结果为离线评估。
 
-[Windows 快速启动](CPU.md) · [下载项目 ZIP](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip) · [算法测试](algorithm_tests/)
+[下载完整仓库](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip) · [问数助手快速体验](metric_lens/README.md#在本机体验) · [履约预警复现](delivery_risk/README.md#cpu-复现) · [推荐与广告 Windows 指南](CPU.md) · [算法测试](algorithm_tests/)
+
+## 电商履约与中文问数
+
+两个项目共用一套 Olist 数据。前者在订单批准时估计履约风险，后者按下单月查询最终服务表现。
+
+| 项目 | 关键问题 | 可复核的结果 |
+| --- | --- | --- |
+| [Delivery Risk · 履约预警](delivery_risk/) | 客服每天能核查约 10% 的新批准订单，优先看哪些？ | 33,368 单按月滚动回测。在相同的 3,400 个名额下，逻辑回归比线路历史规则多命中 115 笔到期未见签收的订单。[七组对照](delivery_risk/results/capacity.csv) |
+| [Metric Lens · 本地中文问数](metric_lens/) | 小模型负责识别指标，SQLite 负责计算，能回答哪些运营问题？ | 对比 Qwen2.5 0.5B 和 1.5B 等六种方案。当前版本在自编回归集上答对 87/90 道可答题，另 3 道请求澄清，拦下 30 道范围外请求。[逐题结果](metric_lens/results/decisions.csv) |
+
+下载仓库后，在根目录运行 `python metric_lens/app.py`，打开 [本机演示](http://127.0.0.1:8765)。回放模式使用标准库和已录制的模型输出。实时推理安装依赖后加 `--live`。
 
 ## 序列建模与多任务学习
 
@@ -42,7 +53,7 @@
 
 ## 复现
 
-上方两个算法项目请按 [CPU 指南](CPU.md) 安装与运行。下方命令只运行三个数据决策案例。
+推荐和广告项目请按 [CPU 指南](CPU.md) 安装与运行。下方命令只运行三个数据决策案例。
 
 环境为 Python 3.12 和 CPU。下载仓库后，在根目录运行以下命令。
 
@@ -63,4 +74,4 @@ python dashboard.py
 - 每个子目录的 `results/` 提供 CSV、JSON 和保留文字对象的 SVG 图。测试包含微型构造样例和汇总数据核对。
 - 项目使用 AI 辅助编程与文档整理。数据来自公开历史样本，情景成本、审核质量和后续实验均为分析设定，无企业内部数据或线上业绩。
 
-**English** · CPU experiments in short-video recommendation and sponsored-search conversion modeling, plus three studies in marketing, search instrumentation and moderation. Each report links to the underlying data, code, estimates and decision limits.
+**English** · Order-level delivery risk scoring, a local Qwen-powered analytics assistant, CPU experiments in short-video recommendation and sponsored-search conversion modeling, plus three studies in marketing, search instrumentation and moderation. Each report links to the underlying data, code, estimates and decision limits.
