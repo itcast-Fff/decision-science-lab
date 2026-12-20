@@ -1,0 +1,28 @@
+{
+  "standard_rows": 1141112,
+  "random_rows": 1186059,
+  "history": 834876,
+  "random_tab1": 1178025,
+  "unique_in_windows": [
+    285126,
+    173039,
+    302585,
+    417267
+  ],
+  "clicks": 490316,
+  "tied_removed": 19691,
+  "users": 25080,
+  "transitions": 315676,
+  "train_users": 20304,
+  "val_users": 5989,
+  "test_users": 8356,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "test_positive": 6474,
+  "test_shortlist": 83560,
+  "selected_by_validation": "ple",
+  "stages": "fixed retrieval, post-retrieval evaluation"
+}

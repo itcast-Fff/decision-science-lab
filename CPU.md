@@ -2,9 +2,28 @@
 
 [推荐流程](recommender/README.md) · [搜索广告流程](sponsored_search/README.md) · [下载完整仓库](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip)
 
-## Windows 快速启动
+## 先跑序列与多任务实验
 
-解压整个仓库。安装 64 位 Python 3.12 并保留 Windows 的 py 启动器。在解压后的根目录双击 [run_cpu.cmd](run_cpu.cmd)。脚本使用本目录下的 .venv-cpu，下载 CPU 版 PyTorch，运行两项实验、16 项测试及两个推理示例。建议预留 4 GB 硬盘空间。无需 CUDA，C++ 部分可选。Windows 启动脚本按命令核对过，完整训练与复现实测环境为 Linux x86-64。
+安装 Windows 64 位 Python 3.12，完整解压仓库，在根目录双击 [run_deep_cpu.cmd](run_deep_cpu.cmd)。默认只用种子 2026，保留全部数据和模型。脚本复用本目录的 .venv-cpu，安装依赖后先后训练两个项目，再运行 35 项算法测试。可以直接从这一步开始。
+
+| 希望复现的内容 | 在仓库根目录运行 PowerShell 命令 | 结果位置 |
+|---|---|---|
+| 两项，单种子 | `.\run_deep_cpu.cmd` | data/experiments/ 下两个子目录 |
+| 两项，正式三种子 | `.\run_deep_cpu.cmd full` | 两个项目的 experiments/，会重新生成报告数据和图 |
+| 只跑推荐，已装依赖 | `.\.venv-cpu\Scripts\python.exe deep_cpu.py recommender` | recommender/experiments/ |
+| 只跑广告，已装依赖 | `.\.venv-cpu\Scripts\python.exe deep_cpu.py sponsored_search` | sponsored_search/experiments/ |
+
+手动安装时按下文创建环境，执行到 pip check 即可。Linux 激活环境后用 `python deep_cpu.py both --quick` 或 `python deep_cpu.py both`。单个项目也可以加 `--quick`。所有命令都重新构造数据与训练模型，共用 data/experiments/ 下的中间结果，请在同一个仓库里依次执行。
+
+**如何核对**　单种子结果对照 [推荐逐次结果](recommender/experiments/per_seed.csv) 和 [广告逐次结果](sponsored_search/experiments/per_seed.csv) 中 seed 为 2026 的行。正式结果对照两份 metrics.csv。单种子报告中跨种子标准差为空，验证集选中方案也可能不同。依赖、CPU 和线程数会影响速度与末位小数。
+
+**完整复跑记录**　在 Linux x86-64、Python 3.12.16、PyTorch 2.9.1+cpu 上，缓存公开数据后用 2 条 CPU 线程在独立目录运行 `python deep_cpu.py both`。推荐流程 221.1 秒，广告流程 179.8 秒，含启动合计 405 秒，按约 80 毫秒采样的进程峰值常驻内存为 1,341 MiB。下载与安装耗时另计。Windows 脚本已逐条检查，实测时间取自 Linux。
+
+原版推理示例使用 `algorithms.py` 生成的基线文件。新实验运行的是离线训练、对照与评估，模型中间数据保存在本机。
+
+## Windows 基础实验与推理
+
+解压整个仓库。安装 64 位 Python 3.12 并保留 Windows 的 py 启动器。在解压后的根目录双击 [run_cpu.cmd](run_cpu.cmd)。脚本使用本目录下的 .venv-cpu，下载 CPU 版 PyTorch，运行两项实验、35 项算法测试及两个推理示例。建议预留 4 GB 硬盘空间。无需 CUDA，C++ 部分可选。Windows 启动脚本按命令核对过，完整训练与复现实测环境为 Linux x86-64。
 
 如果有多个 Python 版本，先用 `py -0p` 确认 3.12。也可以在仓库根目录的 PowerShell 逐条运行，以下命令无需激活环境。
 
@@ -48,7 +67,7 @@ python -m sponsored_search.score
 
 快手的三张表为 log_standard_4_08_to_4_21_pure.csv、log_random_4_22_to_5_08_pure.csv 和 video_features_basic_pure.csv。直接下载原文件，不用 Excel 另存，长整数 ID 需要保留精度。原始数据、局部样本、用户向量和模型均留在 data/。若首次安装或下载期间断网，可恢复后重新执行。
 
-## 运行成本与结果核对
+## 基础实验的运行成本与结果核对
 
 参考环境为 Linux x86-64、Python 3.12.16、PyTorch 2.9.1+cpu、LightGBM 4.6.0、随机种子 2026、每个任务 2 条 CPU 线程。重新创建虚拟环境并从空数据目录下载后，逐个启动进程，峰值按约 80 毫秒采样。下表包含 Python 启动和依赖加载，下载耗时另计。机器、线程数和依赖版本会影响时间和末位小数。
 

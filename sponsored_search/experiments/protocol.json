@@ -1,0 +1,31 @@
+{
+  "rows": 478111,
+  "users": 197694,
+  "train": 288767,
+  "fields": 10,
+  "length": 10,
+  "extra": [
+    "active_30m",
+    "item_recent",
+    "item_seconds",
+    "shop_recent",
+    "shop_seconds",
+    "query_recent",
+    "query_seconds",
+    "category_recent",
+    "category_seconds",
+    "brand_recent",
+    "brand_seconds",
+    "price_delta"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "test": 57418,
+  "test_users": 27641,
+  "empty": 23240,
+  "selected_by_validation": "tree_mean",
+  "prior_definition": "strictly earlier clicks"
+}

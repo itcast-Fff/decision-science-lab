@@ -4,7 +4,18 @@
 
 [Windows 快速启动](CPU.md) · [下载项目 ZIP](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip) · [算法测试](algorithm_tests/)
 
-## 算法项目
+## 序列建模与多任务学习
+
+| 实验报告 | 核心问题 | 三个随机种子的离线结果 |
+|---|---|---|
+| [短视频推荐 · 11 组对照](recommender/experiments/README.md) | 固定双塔候选后，序列信号和任务门控分别贡献多少？ | 给 LightGBM 增加 SASRec 分数，长观看 NDCG@5 从 0.3361 升至 0.3493。PLE 验证集得分最高，测试集与 MMoE 的差值区间跨零。 |
+| [搜索广告 · 14 组对照](sponsored_search/experiments/README.md) | 测试日 40.5% 的点击缺少历史，DIN 的目标注意力还有多少收益？ | 原融合 LogLoss 为 0.081581。树与 DIN 融合为 0.081408，验证集选出的树与均值池化融合为 0.081401，AUC 为 0.6891。 |
+
+[复现实验](CPU.md) · [推荐差值与区间](recommender/experiments/contrasts.csv) · [广告差值与区间](sponsored_search/experiments/contrasts.csv) · [自动化测试](algorithm_tests/test_deep.py)
+
+新神经网络分别训练三次，原始基线固定。区间按用户配对重采样，详细数据窗口、选择规则与限制见两份报告。Windows 双击 `run_deep_cpu.cmd` 可先跑一个种子，直接使用完整数据。
+
+## 基础算法与工程实现
 
 | 项目与报告 | 设计 | 留出数据结果 |
 | :--- | :--- | :--- |
