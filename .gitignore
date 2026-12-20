@@ -1,0 +1,9 @@
+# Public data is fetched locally. Only aggregate results belong in git.
+/data/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env*
+.DS_Store
