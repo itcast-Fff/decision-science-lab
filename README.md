@@ -1,6 +1,21 @@
-# Decision Science Lab · 数据决策案例
+# Decision Science Lab · 推荐、搜索广告与数据决策
 
-**同样的营销预算发给谁？一次搜索怎样才算成功？有限的审核人力该用在哪里？**
+两个可在 CPU 上复现的算法项目，另有三个数据决策案例。所有实验均基于公开历史数据。代码与报告使用 AI 辅助开发，结果为离线评估。
+
+[Windows 快速启动](CPU.md) · [下载项目 ZIP](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip) · [算法测试](algorithm_tests/)
+
+## 算法项目
+
+| 项目与报告 | 设计 | 留出数据结果 |
+| :--- | :--- | :--- |
+| [快手短视频推荐](recommender/README.md) | PyTorch 双塔与多任务学习、LightGBM 精排、标签多样性重排、C++17 向量检索 | 在 8,356 个随机曝光候选池中，6,474 个有长观看正例。精排令正例池 NDCG@5 从 0.3220 提高到 0.3361。加入重排后为 0.3349 |
+| [阿里妈妈搜索广告](sponsored_search/README.md) | 搜索意图匹配、严格历史特征、DeepFM 与 LightGBM、时间外校准 | 在 57,418 条测试点击上，基础树模型到校准融合方案的 AUC 从 0.6588 提高到 0.6843，LogLoss 从 0.082824 降至 0.081581 |
+
+![短视频推荐的精排与多样性取舍](recommender/results/ranking.svg)
+
+[推荐结果与消融](recommender/results/policies.csv) · [广告预测对比](sponsored_search/results/models.csv) · [广告模型推理](sponsored_search/score.py)
+
+## 数据决策案例
 
 三个使用公开数据的独立案例。每个案例都给出决策建议、可修改的假设和下一步验证方案。所有数字来自离线计算或标明假设的情景估算。
 
@@ -15,6 +30,8 @@
 ![相同预算下四种策略的增量访问人数和区间](growth/results/policy.svg)
 
 ## 复现
+
+上方两个算法项目请按 [CPU 指南](CPU.md) 安装与运行。下方命令只运行三个数据决策案例。
 
 环境为 Python 3.12 和 CPU。下载仓库后，在根目录运行以下命令。
 
@@ -35,4 +52,4 @@ python dashboard.py
 - 每个子目录的 `results/` 提供 CSV、JSON 和保留文字对象的 SVG 图。测试包含微型构造样例和汇总数据核对。
 - 项目使用 AI 辅助编程与文档整理。数据来自公开历史样本，情景成本、审核质量和后续实验均为分析设定，无企业内部数据或线上业绩。
 
-**English** · Three reproducible case studies in randomized marketing, search instrumentation and capacity-constrained moderation. Each report links to the underlying data, code, estimates and decision limits.
+**English** · CPU experiments in short-video recommendation and sponsored-search conversion modeling, plus three studies in marketing, search instrumentation and moderation. Each report links to the underlying data, code, estimates and decision limits.
