@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多轮任务与评测 · Decision Science Lab</title>
+<style>
+:root{--paper:#f6f6f0;--navy:#102e39;--text:#183946;--line:#d9e2dd;--soft:#506975;--green:#087366;--mint:#dff2e9;--rust:#994422}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+.bar,main{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:white}
+.bar,nav,.line,.prompt{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{min-height:76px;justify-content:space-between}
+.brand{font:bold 16px Georgia;letter-spacing:1.7px}
+.brand b{color:#75d8ba;font:24px Georgia;margin-right:10px}
+button,input,select{font:inherit;cursor:pointer;color:inherit;border-radius:8px;background:white;padding:9px 13px;border:1px solid var(--line);max-width:100%}
+button:hover{color:var(--green);border-color:var(--green)}
+nav button{color:#cad9df;background:none;border:0;border-radius:0;border-bottom:2px solid transparent;padding:13px 4px}
+nav button.on,nav button:hover{color:white;border-color:#75d8ba}
+main{padding:36px 0}
+h1,h2,p{margin:0}
+h1{font-size:clamp(25px,4vw,33px);letter-spacing:-.5px;margin:4px 0 6px}
+h2{font-size:17px;margin-bottom:14px}
+.kicker,label,.note,.em,.tag,footer{font-size:13px;color:var(--soft)}
+.kicker{color:var(--green);letter-spacing:2px;font-weight:700}
+.actions{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+label{display:flex;flex-direction:column;gap:6px}
+select{font-size:14px;color:var(--text)}
+.line{justify-content:space-between}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:20px;align-items:start}
+article{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0;box-shadow:0 3px 8px #15354305}
+article+article{margin-top:15px}
+.line h2{margin:0}
+.tag,.em{background:var(--mint);color:var(--green);padding:3px 9px;border-radius:6px}
+#feed{height:330px;overflow:auto;padding:14px 3px;margin:13px 0 15px;border-block:1px solid var(--line)}
+.msg{margin:8px 0;padding:11px 14px;border-radius:9px;background:#eff3f3;width:fit-content;max-width:92%;overflow-wrap:anywhere;white-space:pre-line}
+.me{margin-left:auto;background:#dff2e9;color:#07574b}
+.error{background:#ffede6;color:#9b411b}
+#chips{display:flex;gap:6px;flex-wrap:wrap;margin:11px 0}
+#chips button{padding:5px 9px;font-size:13px;color:var(--green);background:#f4faf7}
+.prompt{gap:8px;flex-wrap:nowrap}input{flex:1;min-width:0;cursor:text}
+.primary,.primary:hover{background:var(--green);border-color:var(--green);color:white;font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+#approval{margin-top:12px;background:#fff5e8;padding:12px;border-radius:10px}
+#approval button{margin-left:8px}
+dl{display:grid;grid-template-columns:92px 1fr;gap:8px 0;margin:8px 0}
+dt{color:var(--soft)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+summary{cursor:pointer;padding:6px 0}
+details+details{border-top:1px solid #eef2ef}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 Consolas,monospace;padding:10px;background:#f2f5f3}
+#trace summary,.step{display:flex;gap:8px;align-items:center;font-size:14px}
+.step{justify-content:space-between;margin-bottom:5px}
+#trace b{flex:1}
+.tag.bad{background:#faece3;color:var(--rust)}
+.count{font:600 21px Georgia;color:var(--green)}
+#review article{margin-top:15px}
+#steps{max-height:580px;overflow:auto}
+.turn{padding:14px 0;border-bottom:1px solid var(--line)}
+.turn p{font-size:16px;margin:7px 0}
+img{display:block;width:100%;height:auto}
+footer{padding:22px 0 8px}
+[hidden]{display:none!important}
+@media(max-width:780px){.bar{padding-top:16px;gap:5px}.grid{grid-template-columns:1fr}main{padding-top:24px}article{padding:15px}.line{gap:8px}nav{gap:14px}nav button{font-size:14px}#feed{height:246px}label{max-width:100%}button{padding:8px 10px}.brand{font-size:14px}.actions{gap:8px}#chips button{text-align:left}input{padding:9px}.msg{max-width:98%}}
+</style>
+</head>
+<body>
+<header><div class="bar"><div class="brand"><b>◩</b>DECISION SCIENCE LAB</div>
+<nav><button data-mode="rail" class="on">列车助手</button><button data-mode="orders">订单追问</button><button data-mode="review">轨迹评测</button></nav></div></header>
+<main>
+<section id="chat">
+<div class="line"><div><div class="kicker" id="kind">MULTIWOZ 2.2　/　LOCAL SANDBOX</div>
+<h1 id="headline">从查车到回执核验</h1>
+<p class="note" id="intro">用英文逐步补充行程。时刻表来自公开数据，所有预订均为本机模拟。</p></div>
+<div class="actions"><label id="faultlabel">提交时模拟<select id="fault">
+<option value="clean">正常执行</option><option value="timeout">查询超时</option><option value="expired">报价过期</option><option value="lost_ack">回执丢失</option>
+<option value="stale_read">回查暂时不可见</option><option value="restart">写入后中断</option><option value="denied">业务拒绝</option><option value="outage">服务持续离线</option></select></label>
+<button id="reset">新建对话</button></div></div>
+<div class="grid">
+<article>
+<div class="line"><h2>当前会话</h2><span id="model" class="em"></span></div>
+<div id="feed" aria-live="polite"></div>
+<div class="note">按顺序试试下面的追问，也可以直接输入。</div>
+<div id="chips"></div>
+<form class="prompt" id="form"><input id="q" required maxlength="400" aria-label="发送消息" placeholder="Your next request"><button class="primary">发送</button></form>
+<div id="approval" hidden><span id="bill"></span><button id="confirm" class="primary">确认模拟</button></div>
+</article>
+<aside><article><div class="line"><h2>当前条件</h2><span class="em" id="action">等待输入</span></div><dl id="slots"></dl></article>
+<article><h2>工具调用</h2><div id="trace" class="note">执行后可展开查看参数和结果。</div></article></aside>
+</div></section>
+<section id="review" hidden>
+<div class="kicker">REPLAY　/　MULTIWOZ 2.2</div><h1>对话从哪一轮开始出错？</h1>
+<p class="note">逐轮比较预测与公开标注。灰色文字是数据集中的上一条客服回复，系统只保留截至当前的信息。</p>
+<article><div class="line"><div class="actions">
+<label>按终态筛选<select id="slice"><option value="all">全部对话</option><option value="fail">完整方案出错</option><option value="win">规则错、完整方案对</option><option value="loss">规则对、完整方案错</option></select></label>
+<label>对话编号<select id="case"></select></label>
+<label>方案<select id="variant"><option value="full">完整方案</option><option value="rules">规则基线</option><option value="no_memory">关闭跨轮字段记忆</option><option value="no_context">移除上一轮文本与指代</option><option value="no_scope">移除话题隔离</option><option value="first_write">字段只写一次</option><option value="oracle_intent">参考意图诊断</option></select></label>
+</div><span id="count" class="count"></span></div><div id="steps"></div></article>
+<article><h2>终态与故障恢复对照</h2><img alt="终态准确率和不同故障下的模拟订单核验" src="/chart.svg"></article>
+</section>
+<footer>仅在本机运行　·　公开数据与模拟故障　·　不连接票务系统</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const labels={departure:'出发地',destination:'目的地',day:'星期',arriveby:'最晚到达',leaveat:'最早出发',bookpeople:'人数',month:'下单月',state:'收货州',metric:'指标'};
+const tools={search:'查找车次',quote:'计算票价',reserve:'模拟写入',reconcile:'回查凭证',verify:'核验结果'};
+const rail=['I need a train from Norwich to Cambridge.','On Monday, arriving by 18:00.','Please book tickets for 3 people.','Actually 2 tickets please.'];
+const orders=['2018年3月晚到率','按州拆解','贡献最大的州呢','换成下个月','全国取消率环比'];
+let session,mode='rail',pending='',cases=[],model='',busy=false;
+function node(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
+async function api(url,body){
+ const res=await fetch(url,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});
+ const d=await res.json();if(!res.ok)throw new Error(d.error||'请求失败');return d
+}
+function say(t,cls=''){let f=$('feed');f.append(node('div',t,'msg '+cls));f.scrollTop=f.scrollHeight}
+function lock(val){busy=val;document.querySelectorAll('#chat button,nav button,#fault').forEach(b=>b.disabled=val)}
+function fields(state){$('slots').replaceChildren();for(let [k,v] of Object.entries(state))$('slots').append(node('dt',labels[k]||k),node('dd',v||'全国'))}
+function details(title,obj){let d=node('details','');d.append(node('summary',title),node('pre',JSON.stringify(obj,null,2)));return d}
+function show(d){
+ say(d.text);let r=mode==='rail';
+ fields(r?d.state:{month:d.month,state:d.state,metric:d.metric});
+ $('action').textContent=r?d.action:d.task;
+ let list=$('trace');list.replaceChildren();
+ if(!r)list.append(node('p','还原问题　'+d.question),node('p',d.trace.join(' → ')));
+ (r?d.trace:d.calls).forEach((e,i)=>{
+ let b=details('',e),s=b.querySelector('summary'),status=e.result||'只读';
+ s.append(node('span',String(i+1).padStart(2,'0')),node('b',(tools[e.tool]||'SQLite')+(e.overridden?' · 已纠正模型建议':'')),node('span',status,'tag'+(['timeout','pending','unknown','expired','denied'].includes(status)?' bad':'')));list.append(b)});
+ if(d.writes!=null)list.append(node('p','实际写入 '+d.writes+' 笔'+(d.receipt?'　凭证 #'+d.receipt:''),'em'));
+ pending=d.request||'';$('approval').hidden=!pending;
+ if(pending){$('bill').textContent=d.price?d.price.pax+' 人 · £'+(d.price.pence/100).toFixed(2):'回执待查';$('confirm').textContent=d.price?'确认模拟':'恢复执行'}
+}
+async function send(q,confirm=false){
+ if(busy||(!confirm&&!q))return;lock(true);
+ say(confirm?$('confirm').textContent:q,'me');$('q').value='';
+ try{show(await api(confirm?'/confirm':'/'+mode,{q,session,request:pending,fault:$('fault').value}))}
+ catch(e){say(e.message,'error')}finally{lock(false);$('q').focus()}
+}
+async function fresh(){
+ lock(true);try{session=(await api('/new',{})).session;
+ const r=mode==='rail';$('feed').replaceChildren();$('chips').replaceChildren();$('q').value='';
+ $('kind').textContent=r?'MULTIWOZ 2.2　/　LOCAL SANDBOX':'OLIST　/　ORDER ANALYSIS';
+ $('headline').textContent=r?'从查车到回执核验':'沿用上轮条件，继续分析订单';
+ $('intro').textContent=r?'用英文逐步补充行程。时刻表来自公开数据，所有预订均为本机模拟。':'按下单月和收货州统计，支持承接上文、环比与按州分解。';
+ $('model').textContent=r?model:'SQLite · 只读';$('q').placeholder=r?'Your next request':'接着问一个订单问题';
+ $('faultlabel').hidden=!r;$('approval').hidden=true;pending='';fields({});
+ $('action').textContent='等待输入';$('trace').textContent='执行后可展开查看参数和结果。';
+ say(r?'Where are you travelling from and to?':'想查哪个月、哪项指标？可以先试试 2018 年 3 月晚到率。');
+ (r?rail:orders).forEach(t=>{let b=node('button',t);b.onclick=()=>send(t);$('chips').append(b)})
+ }finally{lock(false)}
+}
+$('form').onsubmit=e=>{e.preventDefault();send($('q').value.trim())};
+$('reset').onclick=fresh;$('confirm').onclick=()=>send('',true);
+$('fault').onchange=()=>{if(pending){pending='';$('approval').hidden=true;say('故障设置已更改，请重新发送人数或行程以更新预览。')}};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ mode=b.dataset.mode;document.querySelectorAll('nav button').forEach(v=>v.classList.toggle('on',v===b));
+ $('review').hidden=mode!=='review';$('chat').hidden=mode==='review';if(mode==='review')filter();else fresh()});
+function filter(){
+ let key=$('slice').value,subset=cases.filter(v=>({all:true,fail:!v.full,win:v.full&&!v.baseline,loss:!v.full&&v.baseline})[key]);
+ $('case').replaceChildren(...subset.map(v=>new Option(v.id,v.id)));$('count').textContent=subset.length+' / '+cases.length;
+ replay()
+}
+async function replay(){
+ const id=$('case').value,m=$('variant').value,target=$('steps');
+ if(!id){target.textContent='请先执行 python -m journey.study 生成逐轮轨迹。';return}
+ const d=await api('/case?'+new URLSearchParams({id,mode:m}));
+ if(id!==$('case').value||m!==$('variant').value)return;target.replaceChildren();
+ for(let [i,t] of d.turns.entries()){
+ let line=node('div','','turn'),header=node('div','','step');header.append(node('b','第 '+(i+1)+' 轮　'+t.action),node('span',t.exact?'状态匹配':'状态有误',t.exact?'tag':'tag bad'));line.append(header);
+ if(t.prior)line.append(node('div',t.prior,'note'));line.append(node('p',t.user),node('div',Object.entries(t.state).map(([k,v])=>(labels[k]||k)+' '+v).join('　')||'本轮没有有效列车条件','note'));
+ line.append(details('条件更新、参考标注与工具结果',{本轮更新:t.patch,预测:t.state,标注:t.expected,参考意图:t.reference,工具:t.observation}));target.append(line)}
+ target.scrollTop=0
+}
+$('slice').onchange=filter;$('variant').onchange=replay;$('case').onchange=replay;
+api('/cases').then(d=>{cases=d.cases;model=d.model;fresh()}).catch(e=>say(e.message,'error'))
+</script></body></html>

@@ -1,0 +1,4 @@
+a,b,wins,losses,delta,low,high
+qwen_history,qwen_current,52,11,0.3203125,0.21875,0.4220703125
+history,current,3,4,-0.0078125,-0.046875,0.03125
+history,qwen_history,45,7,0.296875,0.203125,0.3984375

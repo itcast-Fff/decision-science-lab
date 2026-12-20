@@ -1,4 +1,19 @@
-# 财报计算 Agent 评测 · 模型在哪一步答错
+# Agent 评测 · 多轮任务、工具执行与财报计算
+
+## 多轮任务与自动化评测
+
+[完整评测报告](../journey/EVALUATION.md) · [多轮应用](../journey/) · [外部模型打分](score_dialogues.py) · [逐对话数据](../journey/results/outcomes.csv) · [故障矩阵](../journey/results/faults.csv)
+
+MultiWOZ 2.2 测试集覆盖 489 段列车对话和 3,788 个用户轮次。以对话为单位做配对重采样，完整方案与规则基线分别有 291 段、246 段终态全对。另对 271 个具备可行车次和人数的请求进行故障注入，检查车次、人数、金额与唯一回执。
+
+| 能力 | 可检查的实验 |
+| --- | --- |
+| 样本和标注质量 | [初始抽样](../journey/results/confusion.csv)与[独立分层样本](../journey/results/balanced/confusion.csv)，检查分布变化对结论的影响 |
+| 多轮状态 | [消融与配对区间](../journey/results/paired.csv)，比较清空记忆、去掉话题边界和字段只写一次 |
+| 模型规划 | [事件序列提示](../journey/results/plans.csv)与[结构化提示](../journey/results/compact_plans.csv)，区分模型建议和程序实际操作 |
+| 自动化质检 | [重复、漏报和非法输出检查](score_dialogues.py)，[结果约束与回归测试](../journey_tests/test_results.py) |
+
+## 财报计算 · 模型在哪一步答错
 
 **工具让多少题从错变对？** 同一份财报证据上，Qwen 直接给数值答对 9 题，使用计算器后为 57 题。修复无效参数增加 2 题，按明确年份修正减法列顺序再增加 7 题。训练集拟合的轻量分类器配合同一个计算器答对 72 题，值得保留作低成本基线。
 

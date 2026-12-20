@@ -1,0 +1,6 @@
+scenario,cases,steps,overrides,unassisted,verified
+all,32,168,26,8,32
+clean,8,32,0,8,8
+expired,8,48,8,0,8
+lost_ack,8,40,8,0,8
+stale_read,8,48,10,0,8

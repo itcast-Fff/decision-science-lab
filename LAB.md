@@ -1,5 +1,7 @@
 # 数据分析、实验与 Agent 工作台
 
+多轮交互请使用[列车与订单工作台](journey/)，运行 `python run_agent.py` 后访问 <http://127.0.0.1:8767>。下方原有工作台使用 8766 端口，继续保留实验设计与财报回放。
+
 [查看代码总览](README.md) · [下载 ZIP](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip) · [自动化测试](lab_tests/)
 
 | 想验证的问题 | 从这里开始 | 可复核的材料 |

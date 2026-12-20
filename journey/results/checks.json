@@ -1,0 +1,15 @@
+{
+  "test_dialogues": 1000,
+  "test_rail": 489,
+  "development_rail": 479,
+  "development_user_turns": 3695,
+  "multidomain": 456,
+  "timetable_records": 2828,
+  "distinct_train_ids": 2462,
+  "bookable": 271,
+  "duplicates": 0,
+  "overlap": 0,
+  "missing_variants": 0,
+  "stress_rows": 15176,
+  "invalid_successes": 0
+}
