@@ -2,7 +2,7 @@
 
 **建议先复测手机端的 Rdos 码率策略，再独立测试延迟预加载。** 前者有受控实验的主观评分支持，后者只估算了请求量。两项改动同时上线会让卡顿变化难以归因。
 
-[下载交互看板，保存后用浏览器打开](https://raw.githubusercontent.com/itcast-Fff/decision-science-lab/main/playback_qoe/results/dashboard.html) · [实验方案](EXPERIMENT.md) · [SQL 指标口径](metrics.sql) · [核对记录](results/audit.json)
+[下载交互看板，保存后用浏览器打开](https://raw.githubusercontent.com/itcast-Fff/decision-science-lab/da48080f3d2ca417ede1344ba78ddde0272f4d63/playback_qoe/results/dashboard.html) · [实验方案](EXPERIMENT.md) · [SQL 指标口径](metrics.sql) · [核对记录](results/audit.json)
 
 ![不同网络下评分和视频字节量的配对变化，橙色表示指标变差](results/tradeoff.svg)
 
@@ -58,7 +58,7 @@ WaterlooSQoE-IV 的 1,350 个受控播放样本包含 9,450 条分段记录。�
 
 ## 4　复现与审计
 
-下载[仓库 ZIP](https://github.com/itcast-Fff/decision-science-lab/archive/refs/heads/main.zip)，解压后在 playback_qoe 目录打开 PowerShell。Python 3.12、CPU 即可，首次下载约 94 MB。已生成的 results/dashboard.html 可直接离线打开。
+下载[仓库 ZIP](https://github.com/itcast-Fff/decision-science-lab/archive/da48080f3d2ca417ede1344ba78ddde0272f4d63.zip)，解压后在 playback_qoe 目录打开 PowerShell。Python 3.12、CPU 即可，首次下载约 94 MB。已生成的 results/dashboard.html 可直接离线打开。
 
 ```powershell
 py -3.12 -m venv .venv
