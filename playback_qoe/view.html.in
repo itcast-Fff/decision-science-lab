@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>短视频播放质量与预加载分析</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1100px;padding:32px 24px;background:#f4f6f8;color:#153348;font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+header,section{margin-bottom:18px}section{border:1px solid #dae3e8;background:white;padding:22px;border-radius:14px}h1,h2,p{margin:0 0 10px}h1{font-size:30px;letter-spacing:.5px}h2{font-size:19px}small,.note{font-size:13px;color:#52697c}strong{color:#076f66}label{display:inline-block;margin:4px 20px 8px 0}select{height:38px;line-height:22px;margin-left:7px;background:white;color:#173448;border:1px solid #b7cbd4;border-radius:6px;padding:0 24px 0 8px;appearance:none;font:15px Arial,"Microsoft YaHei",sans-serif;background:linear-gradient(45deg,transparent 50%,#315c72 50%) calc(100% - 12px) 50%/5px 5px no-repeat,linear-gradient(135deg,#315c72 50%,transparent 50%) calc(100% - 7px) 50%/5px 5px no-repeat}input{accent-color:#00776e;vertical-align:middle;max-width:42vw}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 16px}.metrics div{padding:12px;background:#edf6f5;border-radius:8px}.metrics b{display:block;font-size:25px;line-height:1.35;color:#08756c;font-variant-numeric:tabular-nums}.metrics .bad{color:#b2401e}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}td,th{padding:6px 10px;border-bottom:1px solid #e4ebef}td:first-child,th:first-child{text-align:left}tr.active{background:#ebf6f4;font-weight:700}#bars{display:flex;gap:4px;height:29px;margin:8px 0 14px}button{cursor:pointer;color:white;border:0;background:#315c72;border-radius:4px;font:inherit}button:nth-child(-n+3){background:#08776e}button.mark{outline:2px solid #d85926;outline-offset:1px}button:hover{opacity:.84}a{color:#076f66}
+@media(max-width:640px){body{padding:16px 10px}h1{font-size:23px}section{padding:14px}.metrics{gap:5px}.metrics div{padding:8px}.metrics b{font-size:18px}.metrics small{font-size:12px}label{margin-right:0}button{padding:0 3px}}
+</style>
+<header><strong>体验分析　 /　 移动端</strong><h1>短视频播放质量与预加载成本</h1>
+<p>先比较同一组场景中的码率策略，再估算延迟预加载能省下多少流量。</p></header>
+<section><h2>01　哪种策略值得进入灰度测试？</h2>
+<p class="note">WaterlooSQoE-IV 手机端实验。每条网络轨迹包含 5 种内容 × 2 种编码，策略间逐项配对。下方色条按卡顿总时长贡献从高到低排列，点击编号筛选轨迹。</p>
+<div id="bars"></div>
+<label>网络轨迹<select id="net"><option value="0">全部 9 条</option></select></label>
+<label>候选策略<select id="abr"></select></label>
+<span class="note">基准为 RateBased</span>
+<div id="out" class="metrics" aria-live="polite"></div>
+<p id="advice"></p><div class="scroll"><table><thead><tr><th>码率策略</th><th>样本</th><th>卡顿率</th><th>卡顿 P95 秒</th><th>画质 VMAF</th><th>体验 MOS</th><th>视频 MB</th></tr></thead><tbody id="body"></tbody></table></div>
+<p class="note" style="margin-top:10px">卡顿率为出现过卡顿的样本比例，pp 表示百分点。MOS 为真人主观评分，VMAF 为客观画质分。视频大小按完整 28 秒片段计算。</p></section>
+<section><h2>02　第二段视频可以晚多久请求？</h2>
+<p class="note">KuaiRand 随机曝光中时长 28 至不足 32 秒的有效播放记录。假设每段 4 秒，用户在触发时刻仍在观看才请求第二段。</p>
+<label>日期<select id="period"><option value="all">全期</option><option value="early">4 月 22 日至 5 月 4 日</option><option value="late">5 月 5 日至 8 日</option></select></label>
+<label>触发时刻　<input id="ms" type="range" min="0" max="3000" step="500" value="2000"> <b id="when"></b></label>
+<div class="metrics" id="sim" aria-live="polite"></div>
+<p id="budget"></p><p class="note">用所选策略和轨迹的第二段平均大小估算完整请求量，假设观看行为固定且不取消下载。两份数据相互独立。实际流量与卡顿变化须通过线上实验验证。</p></section>
+<footer class="note"><a href="https://kuairand.com/">KuaiRand</a>　/　<a href="https://doi.org/10.21227/j15a-8r35">WaterlooSQoE-IV</a>　·　公开数据离线分析</footer>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), num=(x,n=2)=>x.toFixed(n), pct=x=>num(x*100)+'%', sign=x=>(x>0?'+':'')+num(x);
+const phone=data.strategies.filter(x=>x.device==='phone');
+for(let i=1;i<=9;i++)el('net').add(new Option('轨迹 '+i,i));
+for(const row of phone)if(row.abr!=='RateBased')el('abr').add(new Option(row.abr,row.abr));
+el('abr').value='Rdos';
+for(const t of data.hotspots){
+ const b=document.createElement('button');b.textContent=t.trace;b.style.flex=t.share+' 1 22px';b.title='轨迹 '+t.trace+' · '+pct(t.share);
+ b.onclick=()=>{el('net').value=t.trace;update()};el('bars').append(b);
+}
+function card(k,v,bad=false){return '<div><small>'+k+'</small><b class="'+(bad?'bad':'')+'">'+v+'</b></div>'}
+function update(){
+ const net=+el('net').value, rows=net?data.by_network.filter(x=>x.trace===net):phone;
+ const a=rows.find(x=>x.abr===el('abr').value), b=rows.find(x=>x.abr==='RateBased');
+ const m=a.mos-b.mos,c=a.mb/b.mb-1,s=a.stall_rate-b.stall_rate;
+ document.querySelectorAll('button').forEach(x=>x.classList.toggle('mark',+x.textContent===net));
+ el('out').innerHTML=card('MOS 差值',sign(m)+' 分',m<0)+card('卡顿率差值',sign(s*100)+' pp',s>0)+card('视频字节量变化',sign(c*100)+'%',c>0);
+ const risk=[m<=0?'主观评分未提高':'',s>0?'卡顿率上升':'',c>0?'视频字节量增加':''].filter(Boolean);
+ el('advice').textContent=(risk.length?'需排查：'+risk.join('、')+'。':'满足本组筛选条件，进入复测候选。')+(net?'这条轨迹占手机端总卡顿时长的 '+pct(data.hotspots.find(t=>t.trace===net).share)+'。':'切换到单条轨迹检查平均值掩盖的风险。');
+ el('body').innerHTML=rows.slice().sort((x,y)=>y.mos-x.mos).map(x=>'<tr class="'+(x===a?'active':'')+'">'+[x.abr,x.n,pct(x.stall_rate),num(x.p95_s),num(x.vmaf),num(x.mos),num(x.mb)].map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('');
+ const ms=+el('ms').value, q=data.triggers.find(x=>x.period===el('period').value&&x.upper_s_exclusive===32&&x.trigger_ms===ms);
+ el('when').textContent=num(ms/1000,1)+' 秒';
+ el('sim').innerHTML=card('少发请求占比',pct(q.avoid_share))+card('剩余下载时间',num(q.lead_ms/1000,1)+' 秒')+card('每千次少请求',num(q.avoid_share*1000,0)+' 次');
+ el('budget').textContent=q.n.toLocaleString()+' 次播放中会发起 '+q.requests.toLocaleString()+' 次第二段请求，其中 '+q.unused_requests.toLocaleString()+' 次播放未超过 4 秒。按 '+a.abr+' 的第二段均值 '+num(a.second_mb)+' MB 折算，每千次播放少请求约 '+num(1000*q.avoid_share*a.second_mb,0)+' MB。';
+}
+document.querySelectorAll('input,select').forEach(x=>x.oninput=update);update();
+</script></html>

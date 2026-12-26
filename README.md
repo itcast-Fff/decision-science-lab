@@ -1,5 +1,11 @@
 # Decision Science Lab · 数据科学、推荐广告与大模型应用
 
+## [短视频播放质量与体验优化](playback_qoe/)
+
+[交互看板](playback_qoe/results/dashboard.html) · [配对回测](playback_qoe/results/holdout.csv) · [A/B 测试设计](playback_qoe/EXPERIMENT.md)
+
+手机端 90 对受控样本中，Rdos 对比 RateBased 的主观评分高 8.00 分，平均视频字节量低 51.72%，但两条网络轨迹消耗更多。另用快手 31,178 条短视频播放记录测算第二段预加载的触发时机。
+
 ## 多轮 Agent · 从对话到工具执行
 
 [本机运行](journey/) · [评测与消融](journey/EVALUATION.md) · [用自己的模型打分](agent_eval/score_dialogues.py) · [多轮测试](journey_tests/)
