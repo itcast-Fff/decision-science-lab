@@ -1,0 +1,14 @@
+{
+  "raw": 1186059,
+  "feed": 1178025,
+  "zero_duration": 36632,
+  "zero_watch_after_duration_filter": 2757,
+  "valid": 1138636,
+  "over_duration": 38047,
+  "sessions": 1350,
+  "chunks": 9450,
+  "phone": 450,
+  "pairs_per_strategy": 90,
+  "top3_share": 0.7847739973283661,
+  "sample_per_arm": 82850
+}
